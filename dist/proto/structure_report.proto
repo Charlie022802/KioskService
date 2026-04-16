@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+//option csharp_namespace = "HD.DicomSRGrpcService";
+
+package structure_report;
+
+// The greeting service definition.
+service StructureReport {
+  // Sends a greeting
+  rpc GetObjectSR (GetObjectSRRequest) returns (GetObjectSRReply);
+  rpc QueryStudy (QueryStudyRequest) returns (QueryStudyReply);
+}
+
+// The request message containing the user's name.
+message GetObjectSRRequest {
+  string sop_instance_uid = 1;
+}
+
+// The response message containing the greetings.
+message GetObjectSRReply {
+  string result = 1;
+}
+
+message QueryStudyRequest {
+  string accession_number = 1;
+  int32 report_format_ref = 2;
+}
+
+// The response message containing the greetings.
+message QueryStudyReply {
+  string result = 1;
+}

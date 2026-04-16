@@ -1,0 +1,23 @@
+{
+  "loginPage": {
+    "email": "Email",
+    "id": "User ID",
+    "pw": "Password",
+    "login": "Login",
+    "loginFailed": "Login Failed.",
+    "studyShare": {
+      "pw": "Study share password",
+      "check": "Check password",
+      "failed": "Password incorrect"
+    },
+    "redirectDialog": {
+      "header": "Go to Application:",
+      "app": {
+        "webViewer": "Web Viewer",
+        "adminTool": "Admin Tool",
+        "emr": "Emr",
+        "manuals": "Manuals"
+      }
+    }
+  }
+}

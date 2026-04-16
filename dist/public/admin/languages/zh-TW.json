@@ -1,0 +1,987 @@
+{
+  "common": {
+    "download": "下載",
+    "tagInfo": "Tag Info",
+    "createGroup": "新增群組",
+    "checkUserIdValid": "檢查 User ID 是否有效",
+    "addInGroup": "加入群組",
+    "vendor": "廠商 Bound",
+    "startDate": "開始日期",
+    "endDate": "結束日期",
+    "execute": "執行中",
+    "copy": "複製",
+    "expand": "檢視",
+    "queueRefresh": "重新整理",
+    "halt": "停止",
+    "restart": "重新啟動",
+    "operate": "上傳",
+    "updatePassword": "修改密碼",
+    "echo": "站別連線測試",
+    "insert": "新增",
+    "refresh": "重新整理",
+    "retryAll": "整筆重新上傳",
+    "retryFailed": "失敗重新上傳",
+    "retryJob": "重試 Job",
+    "retry": "重試",
+    "expeditSelected": "立即執行",
+    "increasePriority": "增加優先級別",
+    "decreasePriority": "減少優先級別",
+    "setDelieveryTime": "設定執行日期",
+    "close": "關閉",
+    "collapse": "收合",
+    "open": "展開",
+    "add": "新增",
+    "new": "新增",
+    "ok": "Ok",
+    "cancel": "取消",
+    "query": "查詢",
+    "enableStudyDate": "啟用檢查日期",
+    "config": "設定",
+    "logout": "登出",
+    "noData": "無資料",
+    "all": "全部",
+    "edit": "修改",
+    "editContent": "是否要儲存？",
+    "remove": "刪除",
+    "delete": "確認是否刪除?",
+    "confirm": "確認",
+    "save": "儲存",
+    "addSequence": "加入序列",
+    "dateName": {
+      "today": "今天",
+      "yesterday": "昨天",
+      "weeks": "一週",
+      "month": "一個月",
+      "custome": "自訂"
+    }
+  },
+  "snackbar": {
+    "jobNotFound": "該 job 不存在",
+    "atLeastOne": "請至少輸入一個查詢條件。",
+    "allDate": "請輸入病歷號碼、檢查單號任一項",
+    "success": "執行成功",
+    "fail": "執行失敗",
+    "partialFail": "部分執行失敗",
+    "getDataFailed": "取得資料失敗",
+    "searchFail": "查詢失敗",
+    "fillCorrectly": "表單請填寫正確",
+    "sameDICOMTag": "該 DICOM Tag 已存在",
+    "noDICOMTag": "請填寫 DICOM Tag !!",
+    "noSameDICOMTag": "沒有該 DICOM Tag !!",
+    "sameExeute": "該值已存在",
+    "sameName": "該名稱已存在",
+    "noSameName": "該名稱不存在",
+    "sameAETitle": "該 AE Title 已存在",
+    "noAETitle": "找不到此筆資料，該 AE Title 不存在",
+    "postDeviceInfoFailed": "新增設備失敗",
+    "deleteDeviceInfoFailed": "刪除設備失敗",
+    "patchDeviceInfoFailed": "修改設備失敗",
+    "getDeviceInfoFailed": "取得設備資料失敗",
+    "deviceGroupFailed": "取得群組名稱選單失敗",
+    "insertDeviceGroupNameFailed": "新增設備群組名稱失敗",
+    "deleteDeviceGroupNameFailed": "刪除群組名稱失敗",
+    "postRimageCoverFailed": "上傳失敗",
+    "postInsertRimageListFailed": "新增封面失敗",
+    "postUpdateRimageListFailed": "更新封面失敗",
+    "postDeleteRimageListFailed": "刪除封面失敗",
+    "getRimageInfoFailed": "取得封面資料失敗或無資料",
+    "addUserFailed": "新增使用者失敗",
+    "deleteUserFailed": "刪除使用者失敗",
+    "editUserFailed": "修改使用者失敗",
+    "updatePasswordUserFailed": "修改密碼失敗",
+    "getQueryStudiesResultFailed": "查詢失敗",
+    "postSyetemCoverFailed": "修改系統失敗",
+    "getSystemFailed": "取得系統資料失敗",
+    "postNetworkInfoFailed": "新增遠端設備失敗",
+    "deleteNetworkInfoFailed": "刪除遠端設備失敗",
+    "getNetworkInfoFailed": "取得遠端設備資料失敗或無資料",
+    "getPingTestInfoFailed": "取得 Ping 測試資料失敗",
+    "getEchoInfoFailed": "取得 Echo 資料失敗",
+    "getWorklistInfoFailed": "取得工作排程清單資料失敗",
+    "getPacsCallbackFailed": "取得資料失敗",
+    "deleteFailed": "刪除失敗",
+    "retryFailed": "重試失敗"
+  },
+  "drawer": {
+    "pacsDaily": {
+      "header": "PACS例行作業",
+      "studyManager": "檢查影像管理",
+      "jobManager": "工作佇列管理",
+      "callbackJobManager": "回調工作管理",
+      "cacheManager": "儲存空間管理",
+      "nhi24hrManager": "健保上傳管理"
+    },
+    "pacsSetup": {
+      "header": "PACS設定作業",
+      "workflow": "伺服器",
+      "network": "遠端設備",
+      "source": "影像來源",
+      "routing": "影像繞送",
+      "autopilot": "儲存水位",
+      "archive": "影像歸檔",
+      "group": "群組",
+      "user": "使用者"
+    },
+    "mwl": {
+      "header": "工作排程清單",
+      "local": "排程主機設定",
+      "network": "遠端設備設定",
+      "worklist": "Worklsit SCU查詢",
+      "dataBrowser": "資料庫查詢"
+    },
+    "report": {
+      "header": "報告作業",
+      "reportManager": "報告管理"
+    },
+    "monitor": {
+      "header": "監控作業",
+      "eventMonitor": "事件查詢",
+      "logMonitor": "記錄檔查詢"
+    },
+    "export": {
+      "system": "系統",
+      "header": "燒錄設定作業",
+      "device": "設備",
+      "deviceGroup": "設備群組",
+      "rimage": "Rimage",
+      "kioskDeviceGroup": "Kiosk 設備群組",
+      "kioskDevice": "Kiosk 設備",
+      "kioskDiscImport": "Kiosk 光碟匯入",
+      "kioskSystem": "Kiosk 系統"
+    }
+  },
+  "pacsDaily": {
+    "studyManager": {
+      "delete": {
+        "tooltip": "刪除檢查",
+        "title": "刪除檢查",
+        "passwordLabel": "請輸入您的密碼",
+        "actionButton": "刪除",
+        "passwordCheckFailed": "密碼核對失敗，請檢查您輸入的密碼",
+        "success": "檢查刪除成功",
+        "failedPrefix": "檢查刪除失敗, ",
+        "failedSuffix": "請重新查詢檢查資料"
+      },
+      "merge": {
+        "tooltip": "合併檢查",
+        "titleStep1": "請選擇主要的檢查",
+        "titleStep2": "請確認檢查資料",
+        "actionButton": "合併",
+        "input": {
+          "patientName": "病患姓名",
+          "patientId": "病歷號碼",
+          "accessionNumber": "檢查單號"
+        },
+        "success": "檢查合併成功",
+        "failedPrefix": "檢查合併失敗, ",
+        "failedSuffix": "請重新查詢檢查資料"
+      },
+      "split": {
+        "tooltip": "拆分檢查",
+        "titleStep1": "請選擇拆分的影像",
+        "titleStep2": "請確認檢查資料",
+        "actionButton": "拆分",
+        "imageTable": {
+          "seriesNumber": "系列號碼",
+          "modality": "儀器類別",
+          "instanceNumber": "影像號碼",
+          "contentDate": "影像日期",
+          "contentTime": "影像時間",
+          "seriesDate": "序列日期",
+          "seriesTime": "序列時間",
+          "seriesDescription": "序列述敘",
+          "seriesInstanceUid": "Series instance uid",
+          "sopInstanceUid": "Sop instance uid",
+          "numberOfInstances": "影像數量"
+        },
+        "input": {
+          "patientName": "病患姓名",
+          "patientId": "病歷號碼",
+          "accessionNumber": "檢查單號"
+        },
+        "success": "檢查拆分成功",
+        "failedPrefix": "檢查拆分失敗, ",
+        "failedSuffix": "請重新查詢檢查資料",
+        "loadImageDataFailed": "讀取影像資料失敗，請重試"
+      },
+      "transmit": {
+        "tooltip": "繞送檢查",
+        "title": "請選擇繞送目標",
+        "actionButton": "繞送",
+        "success": "檢查繞送成功",
+        "failedPrefix": "檢查繞送失敗, ",
+        "failedSuffix": "請重新查詢檢查資料",
+        "loadDestinationInfoFailed": "讀取繞送目標資訊失敗，請重試"
+      },
+      "studyInfo": {
+        "tooltip": "修改檢查資訊",
+        "title": "修改檢查資訊",
+        "actionButton": "儲存",
+        "input": {
+          "patientName": "病患姓名",
+          "patientId": "病歷號碼",
+          "patientBirthDate": "病人生日",
+          "patientSex": "病人性別",
+          "accessionNumber": "檢查單號",
+          "studyId": "檢查識別碼",
+          "stationName": "站別名稱",
+          "studyDate": "檢查日期",
+          "studyTime": "檢查時間",
+          "referringPhysicianName": "轉診醫師姓名",
+          "performingPhysicianName": "執行醫師姓名",
+          "studyDescription": "檢查敘述",
+          "otherPatientIds": "其他ID",
+          "otherPatientNames": "其他姓名",
+          "institutionName": "機構名稱",
+          "institutionalDepartmentName": "部門名稱",
+          "procedureCode": "醫令碼"
+        },
+        "success": "檢查資訊已儲存",
+        "failedPrefix": "修改檢查資訊失敗, ",
+        "failedSuffix": "請重新查詢檢查資料"
+      },
+      "lock": {
+        "lock": "鎖定檢查",
+        "unlock": "解鎖檢查",
+        "lockSuccess": "檢查鎖定成功",
+        "unlockSuccess": "檢查解鎖成功",
+        "lockFailed": "檢查鎖定失敗, ",
+        "unlockFailed": "檢查解鎖失敗, ",
+        "failedSuffix": "請重新查詢檢查資料"
+      },
+      "protect": {
+        "protect": "保護檢查",
+        "unprotect": "移除檢查保護",
+        "datePicker": "請選擇保護檢查到期日",
+        "actionButton": "保護檢查",
+        "protectSuccess": "保護檢查成功",
+        "unprotectSuccess": "移除檢查保護成功",
+        "protectFailed": "保護檢查失敗, ",
+        "unprotecFailed": "移除檢查保護失敗, ",
+        "failedSuffix": "請重新查詢檢查資料"
+      },
+      "autoFix": {
+        "tooltip": "自動校正檢查",
+        "success": "自動校正檢查成功",
+        "failedPrefix": "自動校正失敗, ",
+        "failedSuffix": "請重新查詢檢查資料"
+      },
+      "manualFix": {
+        "title": "排程清單查詢",
+        "tooltip": "手動校正檢查",
+        "success": "手動校正檢查成功",
+        "failed": "手動校正失敗",
+        "getRemoteAEFailed": "讀取排程AE失敗",
+        "tooltipOn": "手動校正檢查",
+        "tooltipOff": "關閉手動校正檢查",
+        "query": {
+          "condition": {
+            "patientId": "病歷號碼",
+            "patientName": "病患姓名",
+            "accessionNumber": "檢查單號",
+            "all": "全部",
+            "today": "今天",
+            "yesterday": "昨天",
+            "weeks": "一週",
+            "month": "一個月",
+            "custome": "自訂",
+            "scheduledDate": "排程日期",
+            "scheduledStartDate": "開始日期",
+            "scheduledEndDate": "結束日期",
+            "modality": "儀器類別",
+            "mwlAeTitle": "排程 AE Title",
+            "stationName": "站別名稱"
+          },
+          "result": {
+            "patientId": "病歷號碼",
+            "accessionNumber": "檢查單號",
+            "patientName": "病患姓名",
+            "studyDate": "檢查日期",
+            "modality": "儀器類別",
+            "studyDescription": "檢查敘述",
+            "procedureCode": "醫令碼",
+            "stationName": "站別名稱",
+            "studyInstanceUid": "Study instance UID"
+          }
+        }
+      },
+      "retrieveImages": {
+        "tooltip": "取回影像",
+        "title": "取回影像"
+      },
+      "nonVerifyFix": {
+        "tooltip": "不校正檢查"
+      },
+      "queryTitle": "檢查查詢",
+      "clearQuery": { "tooltip": "清除查詢資料" },
+      "picture": {
+        "tooltip": "影像預覽",
+        "tagStr": "Tag",
+        "name": "Name",
+        "value": "Values"
+      }
+    },
+    "cacheManager": {
+      "editData": {
+        "input": {
+          "aeTitle": "AE Title",
+          "dirPath": "資料夾路徑",
+          "type": "空間類型",
+          "priority": "優先順序",
+          "isOpen": "是否啟用",
+          "totalSpace": "總空間(mb)",
+          "freeSpace": "剩餘空間(mb)",
+          "available": "使用空間(mb)",
+          "activity": "目前狀態",
+          "path": "資料夾路徑"
+        }
+      },
+      "dialog": {
+        "loadWorkflowFailed": "讀取工作流程失敗，請重試",
+        "deleteCacheFailed": "刪除儲存空間失敗，請重試",
+        "editCacheFailed": "編輯儲存空間失敗，請重試",
+        "loadCacheFailed": "讀取儲存空間失敗，請重試",
+        "addCacheFailed": "新增儲存空間失敗，請重試",
+        "addCacheError": "資料夾路徑不可重複，請重試"
+      }
+    },
+    "jobManager": {
+      "table": {
+        "completed": "完成",
+        "remaining": "剩餘",
+        "user": "使用者",
+        "aeTitle": "主機",
+        "queueName": "佇列類型",
+        "accessionNumber": "檢查單號",
+        "automaticallyRefresh": "自動更新清單 ({{count}}s)",
+        "dateTimeCreated": "日期時間",
+        "dateTime": "日期時間",
+        "destination": "繞送目標資訊",
+        "jobType": "工作類型",
+        "patientId": "病歷號碼",
+        "source": "影像來源",
+        "retries": "重試次數",
+        "status": "狀態",
+        "scheduledDate": "日期",
+        "scheduledStartDate": "開始日期",
+        "scheduledEndDate": "結束日期",
+        "workflow": "伺服器",
+        "date": "日期",
+        "message": "訊息",
+        "type": "工作類型",
+        "priority": "優先順序",
+        "deliveryTime": "執行時間",
+        "specifiedTime": "指定時間",
+        "errorMessage": "錯誤訊息"
+      }
+    },
+    "nhi24hrManager": {
+      "table": {
+        "csvFilename": "csv檔案名稱",
+        "status": "狀態",
+        "dateRange": "日期",
+        "createdStartDate": "開始日期",
+        "createdEndDate": "結束日期",
+        "uploadDate": "上傳日期",
+        "filename": "檔案名稱",
+        "type": "上傳檔案類別",
+        "patientId": "病歷號",
+        "accessionNumber": "檢查單號",
+        "errorMessage": "錯誤訊息",
+        "date": "日期",
+        "message": "訊息"
+      }
+    }
+  },
+  "pacsSetup": {
+    "user": {
+      "input": {
+        "id": "*ID",
+        "name": "*名稱",
+        "email": "Email",
+        "group": "群組",
+        "password": "*輸入新密碼",
+        "rePassword": "*再次輸入新密碼"
+      },
+      "table": {
+        "id": "ID",
+        "name": "名稱",
+        "email": "Email",
+        "group": "群組"
+      },
+      "tip": {
+        "must": "*為必填欄位",
+        "checkPassword": "密碼輸入不一致，請重新確認！"
+      }
+    },
+    "network": {
+      "table": {
+        "Operator": "Operator",
+        "Value": "Value",
+        "group": "群組",
+        "aeTitle": "AE Title",
+        "host": "IP",
+        "port": "通訊埠",
+        "enable": "啟用",
+        "notes": "備註",
+        "aliasName": "別名",
+        "transmitSetting": "傳送設定",
+        "retryType": "重試方式",
+        "retryInterval": "間隔時間（秒）",
+        "maxRetries": "重試次數",
+        "isUsing": "啟動批次作業",
+        "startTime": "開始時間",
+        "stopTime": "結束時間",
+        "image": "Image",
+        "imageCompression": "影像壓縮語法",
+        "stationType": "站別種類",
+        "stationIsAllowTo": "站別允許操作",
+        "allowCStore": "傳送影像至主機",
+        "canSendMultiframe": "傳送動態影像",
+        "canSendKeyImagesOnly": "只傳送 Key Image",
+        "canSendStorageCommit": "傳送 Storage Commit",
+        "storageCommitAETitle": "AE Title",
+        "openStudyTimeoutText": "",
+        "openStudyTimeoutAText": "檢查關閉於",
+        "openStudyTimeout": "",
+        "openStudyTimeoutBText": "秒數(連線逾時時間)",
+        "receiveWithDecoding": "接收影像改用特定編碼",
+        "allowCFind": "查詢主機影像",
+        "allowCMove": "從主機上取回影像",
+        "queryMaxNumber": "查詢最大筆數",
+        "isDicomValidation": "DICOM內容驗證正確才接收",
+        "isSendLEIONly": "限定Little Endian才可傳送/接收",
+        "noneZeroStatusForDuplicate": "接收已存在影像回傳錯誤訊息",
+        "serverIsAllowedTo": "主機允許操作",
+        "canTransmit": "傳送影像至站別",
+        "canQuery": "從站別查詢/取回影像",
+        "sendWithEncoding": "傳送時影像編碼",
+        "store": "C-Store",
+        "isAllowDuplicate": "允許接收重複影像",
+        "isJsonDeletePrivateTag": "刪除私有DICOM Tag",
+        "fixSeriesUid": "檢查和序列UID相同時修改序列UID",
+        "skipOnlineStorage": "略過online儲存空間",
+        "ignoreWriteNumberFormatError": "略過DICON Tag數字格式錯誤",
+        "convertStorageTransferSyntax": "儲存壓縮語法",
+        "dicomImportModified": "DICOM 標籤置換",
+        "parameter1": "參數1",
+        "parameter2": "參數2",
+        "parameter3": "參數3",
+        "path": "DICOM Tag",
+        "exeuteType": "執行動作",
+        "execute": "執行動作",
+        "dicomTagFilter": "符合DICOM標籤條件即拒收",
+        "dicomTagFilterText": "DICOM標籤拒收設定",
+        "dicomClinet": "DICOM Client",
+        "associationLingerTimeoutInMs": "連線等待時間",
+        "associationReleaseTimeoutInMs": "連線釋放時間",
+        "associationRequestTimeoutInMs": "接收請求等待時間",
+        "maximumNumberOfRequestsPerAssociation": "最大請求數量",
+        "queryAndRetrieve": "Query/Retrieve",
+        "studyStatus": "查詢模式",
+        "inBound": "inBound",
+        "outBound": "outBound",
+        "deep": "",
+        "dicomTag": "DICOM Tag",
+        "vr": "vr",
+        "Table": "Table",
+        "Column": "Column",
+        "Default": "Default",
+        "convert": "DICOM 格式轉換",
+        "toJpeg": "靜態影像產生jpeg",
+        "dicomPDFToImage": "DICOM PDF 轉換圖片格式",
+        "dicomPDFToImageTextA": "DPI ",
+        "dicomPDFToImageTextB": "寬",
+        "dicomPDFToImageTextC": "高",
+        "pdfDpi": "DPI",
+        "pdfScaleWidth": "寬",
+        "pdfScaleHeight": "高",
+        "dicomPDFToImageTextTip": "( 寬或高其中一個為負數，依PDF原始大小轉出圖片 )",
+        "toDicomMpeg4": "動態影像產生 mpeg4",
+        "jobQueue": "工作佇列",
+        "priority": "優先順序",
+        "dicomPDFTransmitOption": "DICOM PDF 傳送選項",
+        "pdfToImage": "PDF 轉圖片",
+        "singleImagePerDicom": "單張圖片轉一份 DICOM 檔案",
+        "imageDpi": "DPI",
+        "imageScaleWidth": "寬",
+        "imageScaleHeight": "高",
+        "workList": "工作排程清單",
+        "createWorklist": "依影像來源新增工作排程清單",
+        "createWorklistFromExport": "依燒錄 job 來源新增工作排程清單",
+        "template": "模板",
+        "squence": "陣列內容",
+        "keyName": "名稱",
+        "keyValue": "值",
+        "name": "名稱",
+        "value": "值",
+        "echoDialogTitle": "站別測試連線",
+        "workflow": "伺服器",
+        "station": "站別",
+        "performPingFirst": "先執行ping"
+      },
+      "dialog": {
+        "new": {
+          "title": "新增遠端設備",
+          "do": "新增",
+          "success": "新增成功",
+          "warning": "表單請填寫正確",
+          "toggleButtons": {
+            "station": "站別",
+            "configuration": "組態",
+            "capatilities": "功能",
+            "advance": "進階設定"
+          }
+        },
+        "edit": {
+          "title": "修改遠端設備",
+          "failed": "修改失敗",
+          "warning": "表單請填寫正確",
+          "toggleButtons": {
+            "station": "站別",
+            "configuration": "組態",
+            "capatilities": "功能",
+            "advance": "進階設定"
+          }
+        },
+        "dicomTagFilter": {
+          "submit": "儲存"
+        },
+        "inOutBound": {
+          "title": { "inBound": "In Bound", "outBound": "Out Bound" }
+        },
+        "template": {
+          "add": {
+            "title": "模板新增",
+            "name": "Name",
+            "value": "Value"
+          },
+          "edit": {
+            "title": "模板修改",
+            "name": "Name",
+            "value": "Value"
+          },
+          "delete": {
+            "title": "確認是否刪除?"
+          }
+        },
+        "echo": { "submit": "測試" }
+      },
+      "example": {
+        "example": "範例",
+        "dicomImportModified": {
+          "t1": "固定值：ReplaceAll('Fixed value')",
+          "t2": "依指定DICOM標籤置換：ReplaceAll(GetTagValue('00100020'))",
+          "t3": "依私有DICOM標籤及名稱符合時置換：ReplaceAll(GetTagValue('00331015', 'MITRA OBJECT UTF8 ATTRIBUTES 1.0'))",
+          "t4": "將指定字串置換成固定值：Replace('abc','xx')",
+          "t5": "清空DICOM標籤值：Clear()",
+          "t6": "刪除DICOM標籤：Remove()",
+          "t7": "某個位置值＝指定字置換成固定值：ReplaceAt('X','x',0)"
+        },
+        "inOutBound": {
+          "t1": "Default Example：",
+          "t2": "Text",
+          "t3": "single：\"US\"",
+          "t4": " multiple：\"US\",\"DX\"",
+          "t5": "Number",
+          "t6": "single ：10",
+          "t7": "multiple：10,20"
+        },
+        "template": {
+          "t1": "Value Example：",
+          "t2": "Text：\"US\"",
+          "t3": "Number：10"
+        }
+      }
+    },
+    "archive": {
+      "tabNavigation": {
+        "configuration": "組態",
+        "location": "歸檔位置",
+        "offline": "離線備份"
+      },
+      "configuration": {
+        "dayAfterCreated": "檢查資料新增x天後歸檔",
+        "dayAfterReported": "報告完成x天後歸檔",
+        "maxCompressSizeGb": "歸檔單一檔案容量上限 (GB)",
+        "activeTime": "執行時間",
+        "sunday": "星期日",
+        "monday": "星期一",
+        "tuesday": "星期二",
+        "wednesday": "星期三",
+        "thursday": "星期四",
+        "friday": "星期五",
+        "saturday": "星期六",
+        "sundayStartDate": "開始",
+        "sundayEndDate": "結束",
+        "mondayStartDate": "開始",
+        "mondayEndDate": "結束",
+        "tuesdayStartDate": "開始",
+        "tuesdayEndDate": "結束",
+        "wednesdayStartDate": "開始",
+        "wednesdayEndDate": "結束",
+        "thursdayStartDate": "開始",
+        "thursdayEndDate": "結束",
+        "fridayStartDate": "開始",
+        "fridayEndDate": "結束",
+        "saturdayStartDate": "開始",
+        "saturdayEndDate": "結束"
+      },
+      "location": { "cachePath": "路徑", "isUsing": "啟用" },
+      "offline": {
+        "hourAfterCreated": "歸檔x小時後儲存至離線媒體",
+        "storageType": "離線媒體類別",
+        "maxMediaMb": "媒體容量上限",
+        "minMediaMb": "媒體容量下限",
+        "copies": "份數",
+        "btwName": "封面名稱",
+        "userId": "使用者ID",
+        "activeTime": "執行時間  ",
+        "sunday": "星期日",
+        "monday": "星期一",
+        "tuesday": "星期二",
+        "wednesday": "星期三",
+        "thursday": "星期四",
+        "friday": "星期五",
+        "saturday": "星期六",
+        "sundayStartDate": "開始",
+        "sundayEndDate": "結束",
+        "mondayStartDate": "開始",
+        "mondayEndDate": "結束",
+        "tuesdayStartDate": "開始",
+        "tuesdayEndDate": "結束",
+        "wednesdayStartDate": "開始",
+        "wednesdayEndDate": "結束",
+        "thursdayStartDate": "開始",
+        "thursdayEndDate": "結束",
+        "fridayStartDate": "開始",
+        "fridayEndDate": "結束",
+        "saturdayStartDate": "開始",
+        "saturdayEndDate": "結束"
+      }
+    },
+    "autopilot": {
+      "table": {
+        "aeTitle": "AE Title",
+        "host": "Host",
+        "port": "Port",
+        "aliasName": "Alias Name",
+        "amberLine": "Amber 預警水位(%)",
+        "redLine": "Red 警戒水位(%)",
+        "sleepTime": "間隔時間 (秒)",
+        "deleteDatabase": "刪除資料庫",
+        "green": "Green 安全水位",
+        "isGreenUsing": "啟用",
+        "isGreenVerifiedFlag": "校正",
+        "greenStudyStatus": "檢查狀態",
+        "greenHrsSinceCreated": "已建立（小時）",
+        "greenHrsSinceAccessed": "未存取（小時）",
+        "amber": "Amber 預警水位",
+        "isAmberUsing": "啟用",
+        "isAmberVerifiedFlag": "校正",
+        "amberStudyStatus": "檢查狀態",
+        "amberHrsSinceCreated": "已建立（小時）",
+        "amberHrsSinceAccessed": "未存取（小時）",
+        "red": "Red 警戒水位",
+        "failedKeepDays": "校正失敗影像保留天數",
+        "isRedUsing": "啟用",
+        "isRedVerifiedFlag": "校正",
+        "redStudyStatus": "檢查狀態",
+        "redHrsSinceCreated": "已建立（小時）",
+        "redHrsSinceAccessed": "未存取（小時）"
+      }
+    },
+    "source": {
+      "tabNavigation": {
+        "description": "描述設定",
+        "hisVerification": "校正設定",
+        "routing": "繞送規則"
+      },
+      "table": {
+        "pw": "密碼",
+        "account": "帳號",
+        "loginUrl": "認證網址",
+        "authMethod": "認證方式",
+        "contentType": "內容格式",
+        "timeoutInMs": "連線逾時(毫秒)",
+        "httpMethod": "傳送方法",
+        "url": "API網址",
+        "api": "傳送API",
+        "saveLocation": "儲存位置",
+        "noRoutingData": "沒有繞送規則",
+        "name": "匿名名稱",
+        "destinationAeTitle": "目標",
+        "convertFailToNonVerified": "檢查校正失敗自動轉為NonVerified狀態",
+        "destinationAeRef": "繞送目標",
+        "replaceUid0": "same Uid",
+        "replaceDate0": "Offset Days",
+        "replace2": "Replace With",
+        "replace1": "End Position",
+        "replace0": "Start Position",
+        "replaceAll0": "Replace With",
+        "replaceUid": "ReplaceUid",
+        "replaceDate": "ReplaceDate",
+        "replace": "Replace",
+        "replaceAll": "ReplaceAll",
+        "param": "參數",
+        "func": "方式",
+        "dicomtag": "Dicom tag",
+        "anonymiseInstanceUid": "覆蓋UID(Study、Series、SOP Instance UID)",
+        "anonymiseRef": "DICOM匿名",
+        "sun": "星期日",
+        "mon": "星期一",
+        "tue": "星期二",
+        "wed": "星期三",
+        "thu": "星期四",
+        "fri": "星期五",
+        "sat": "星期六",
+        "attributeType": "屬性類別",
+        "attributeName": "屬性名稱",
+        "constraintType": "條件類型",
+        "constraintValue": "條件值",
+        "routingName": "繞送預設設定",
+        "routingRef": "繞送預設設定",
+        "routingTime": "繞送時間",
+        "routingContent": "繞送內容",
+        "routingTimeName": "繞送時間名稱",
+        "anonymiseName": "DICOM匿名",
+        "summaryOnly": "只傳送key image",
+        "summaryIfAvailable": "若key image 存在，則只繞送key image",
+        "summaryIfAvailableText": "只繞送key image",
+        "callingAeTitle": "使用此AE Title執行繞送",
+        "destinationAeRefs": "繞送目標",
+        "routingDestinations": "繞送目標",
+        "routingConstraints": "繞送條件",
+        "stationName": "站別名稱",
+        "aliasName": "別名",
+        "institutionName": "機構名稱",
+        "departmentName": "部門名稱",
+        "hisVerification": "校正設定",
+        "routing": "繞送規則",
+        "routingRefs": "繞送規則",
+        "verifyFlag": "執行HIS校正",
+        "hisAeTitle": "校正資料使用 HIS AE Title",
+        "notificationOptions": "通知選項",
+        "notifyCompleted": "檢查到達時傳送MPPS至HIS AE",
+        "verificationOptions": "校正選項",
+        "onlyStudyDateVerifyModality": "加上使用儀器類別",
+        "bothVerifyModality": "當使用檢查日期時加上使用儀器類別",
+        "verifyPatientId": "使用病歷號碼",
+        "verifyPatientName": "使用病患姓名",
+        "patientIdentification": "2.病人識別",
+        "studyIdentification": "1.檢查識別",
+        "verifyAccessionNumber": "使用檢查單號",
+        "verifyStudyDate": "使用檢查日期",
+        "verifyAccessionNumberAndVerifyStudyDate": "檢查單號優先使用，否則使用檢查日期"
+      }
+    },
+    "routing": {
+      "table": {
+        "modality": "儀器類別",
+        "destinationAeTitle": "繞送目標",
+        "destinationAeRef": "繞送目標",
+        "anonymiseName": "DICOM匿名",
+        "anonymiseRef": "DICOM匿名"
+      }
+    }
+  },
+  "export": {
+    "system": {
+      "table": {
+        "browserDeviceAutoRefreshSec": "網頁重新顯示設備資訊秒數",
+        "browserBurnAutoRefreshSec": "網頁重新顯示燒錄狀態秒數",
+        "burnMaxCount": "燒錄最大份數",
+        "cdWarningPercent": "CD低於百分比時發出警示",
+        "dvdWarningPercent": "DVD低於百分比時發出警示",
+        "bdWarningPercent": "BD低於百分比時發出警示",
+        "inkWarningPercent": "色帶低於百分比時發出警示",
+        "transferWarningPercent": "膠模低於百分比時發出警示",
+        "cdMediaByte": "CD容量大小(Byte)",
+        "dvdMediaByte": "DVD容量大小(Byte)",
+        "bdMediaByte": "BD容量大小(Byte)",
+        "name": "輸出格式名稱",
+        "modalityName": "儀器類別",
+        "modalityValue": "預估大小 (Byte)",
+        "onlyJpeg": "只輸出JPEG",
+        "containViewer": "包含cd viewer",
+        "createDicomFolder": "包含DICOM資料夾",
+        "includeExtension": "包含DICOM副檔名",
+        "dicomTagRules": "DICOM 標籤置換",
+        "path": "DICOM Tag",
+        "execute": "執行動作",
+        "exeuteType": "執行動作",
+        "parameter1": "參數1",
+        "parameter2": "參數2",
+        "parameter3": "參數3",
+        "hisAeTitle": "校正資料使用 HIS AE Title",
+        "rimageDevice": "Rimage 設備"
+      },
+      "toggleButtons": {
+        "configuration": "組態",
+        "output": "輸出格式",
+        "dicomEstimatedSize": "DICOM 預估大小"
+      },
+      "dialog": {
+        "delete": { "title": "確認是否刪除?" },
+        "add": { "title": "新增輸出格式" },
+        "edit": { "title": "修改輸出格式" },
+        "changeConfiguration": { "title": "您有未儲存的變更" }
+      }
+    },
+    "device": {
+      "table": {
+        "device": "設備",
+        "aliasName": "別名",
+        "deviceGroupName": "群組名稱",
+        "deviceGroupRef": "群組名稱",
+        "deviceUuid": "設備ID",
+        "expiryDate": "開通到期日",
+        "vendor": "廠商名稱"
+      }
+    },
+    "deviceGroup": {
+      "table": {
+        "deviceGroupName": "設備群組名稱"
+      },
+      "tooltip": {
+        "refreshFailed": "設備群組名稱資料取得失敗",
+        "deviceGroupFailed": "設備群組名稱選單取得失敗"
+      }
+    },
+    "rimage": {
+      "table": {
+        "collapse": "收合",
+        "label": "標籤",
+        "coverName": "封面名稱",
+        "name": "光碟變數",
+        "value": "值",
+        "btw-hash": "BTW",
+        "jpg-hash": "Image",
+        "operateCol": "操作",
+        "operateButton": "上傳封面檔案",
+        "type": "類別",
+        "selectFile": "選擇檔案",
+        "addLabel": "新增/修改標籤",
+        "addName": "光碟變數",
+        "addValueType": "取值方式",
+        "addValue": "值",
+        "fixedValue": "固定值",
+        "labelTitle": "標籤",
+        "dicomTag": "DICOM Tag",
+        "close": "收合",
+        "open": "展開"
+      },
+      "dialog": {
+        "operate": {
+          "warning": "請選擇檔案"
+        },
+        "dialog": {
+          "title": "覆蓋原值?"
+        }
+      }
+    },
+    "kioskDeviceGroup": { "table": { "deviceGroupName": "設備群組名稱" } },
+    "kioskDevice": {
+      "table": {
+        "cathy": "國泰醫院",
+        "device": "設備",
+        "aliasName": "別名",
+        "deviceGroupName": "群組名稱",
+        "deviceGroupRef": "群組名稱",
+        "deviceUuid": "設備ID",
+        "expiryDate": "開通到期日",
+        "vendor": "廠商名稱",
+        "divisionNo": "院區別",
+        "costNo": "科別代號",
+        "drNo": "醫師代號",
+        "roomNo": "診間代號",
+        "macNo": "機台號碼",
+        "stockCostNo": "扣庫單位"
+      }
+    },
+    "kioskDiscImport": {
+      "discStorageDialog": {
+        "title": "光碟儲存狀況"
+      },
+      "seriesInfoDialog": {
+        "title": "序列資訊"
+      },
+      "cardPhotoDialog": {
+        "title": "擷像紀錄",
+        "insertTitle": "插卡擷取",
+        "ejectTitle": "退卡擷取",
+        "inserted": "插卡擷取",
+        "removed": "退卡擷取",
+        "noImage": "無影像資料",
+        "dateTimeCreated": "日期時間",
+        "otherPatientId": "身分證字號",
+        "patientId": "病歷號碼",
+        "patientName": "病患姓名"
+      },
+      "tableBar": {
+        "retryJob": "重試Job",
+        "seriesInfo": "序列資訊",
+        "cardPhoto": "擷像紀錄",
+        "discStorage": "光碟儲存狀況"
+      },
+      "table": {
+        "dateTimeCreated": "日期時間",
+        "startDate": "開始日期",
+        "endDate": "結束日期",
+        "patientId": "病歷號碼",
+        "patientName": "病患姓名",
+        "status": "狀態",
+        "deviceUuid": "設備",
+        "deviceName": "設備名稱",
+        "ejectDisc": "退片",
+        "discEventRef": "記錄ID",
+        "formNo": "匯入單號",
+        "otherPatientId": "身分證字號",
+        "insertedTime": "讀取時間",
+        "ejectedTime": "退出時間",
+        "slotNo": "光碟位置",
+        "drivetType": "匯入設備",
+        "statusCode": "狀態碼",
+        "activityRecords": "流程記錄",
+        "errorMessage": "錯誤訊息",
+        "automaticallyRefresh": "自動重新整理清單 ({{count}}s)",
+        "date": "日期時間",
+        "message": "訊息",
+        "discTransfer": "",
+        "transferLoadFailed": "載入傳送記錄失敗。"
+      },
+      "transfer": {
+        "accessionNumber": "檢查單號",
+        "status": "狀態",
+        "statusCode": "狀態說明",
+        "studyDescription": "檢查敘述",
+        "dicomConnection": "傳送目標",
+        "totalImages": "需傳送影像數量",
+        "doneImages": "已傳送影像數量",
+        "retryCount": "重試次數",
+        "nextRetryAt": "下次重試時間",
+        "priority": "優先順序",
+        "studyInstanceUid": "Study Instance UID",
+        "errorMessage": "錯誤訊息"
+      }
+    }
+  },
+  "mwl": {
+    "network": {
+      "tabNavigation": { "NETWORK": "遠端設備" },
+      "table": {
+        "vendor": "廠商",
+        "product": "設備",
+        "aeTitle": "AE Title",
+        "host": "Host",
+        "port": "Port",
+        "sendWithEncoding": "傳送編碼",
+        "queryMaxNumber": "查詢最大筆數",
+        "joinProcedure": "開啟一單多令",
+        "skipProcedureCodeSequence": "略過Procedure Code Sequence",
+        "inBound": "inBound",
+        "outBound": "Out Bound"
+      }
+    }
+  }
+}

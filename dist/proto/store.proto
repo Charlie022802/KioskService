@@ -1,0 +1,52 @@
+syntax = "proto3";
+
+option csharp_namespace = "HD.DicomStoreGrpcService";
+
+package store;
+
+// The greeting service definition.
+service Storer {
+  // Sends a greeting
+  rpc Save (StoreRequest) returns (StoreReply);
+}
+
+// The request message containing the user's name.
+message StoreRequest {
+  string fileName = 1;
+  SvgInfo svg = 2;
+}
+
+// The response message containing the greetings.
+message StoreReply {
+  string message = 1;
+  string errorMessage = 2;
+}
+
+message SvgInfo {
+  MimeType mimeType = 1;
+  XmlBrandType xmlBrand = 2;
+  SvgOutputType svgOutputType = 3;
+}
+
+enum SvgOutputType {
+  format_3x4 = 0;
+  format_3x4_noheader = 1;
+  format_12x1 = 2;
+  format_12x1_noheader = 3;
+}
+
+enum MimeType {
+  dicom = 0;
+  xml = 1;
+  ecg = 2;
+  scp = 3;
+}
+
+enum XmlBrandType {
+  philips = 0;
+  ge_mac = 1;
+  ge_muse = 2;
+  hl7_aecg = 3;
+  infinitt = 4;
+}
+

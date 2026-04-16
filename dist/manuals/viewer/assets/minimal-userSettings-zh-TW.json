@@ -1,0 +1,319 @@
+{
+  "locale": "zh-TW",
+  "query": {
+    "matchingAttributes": {
+      "tags": {
+        "x00100020": { "placeholder": "病歷號碼" },
+        "x00080050": { "placeholder": "檢查單號" },
+        "x00080061": {
+          "placeholder": "類別",
+          "dropDown": ["CR", "DX", "US", "CT"]
+        },
+        "x00080020": {
+          "format": "yyyy-MM-dd",
+          "startDate": "開始日期",
+          "endDate": "結束日期",
+          "enabled": true
+        }
+      },
+      "quickDate": { "今天": 0, "昨天": -1, "一週": 7, "一個月": 31 }
+    },
+    "includefields": {
+      "x00100020": "病歷號碼",
+      "x00100010": "姓名",
+      "x00080050": "檢查單號",
+      "x00080061": "類別",
+      "x00080020": "檢查日期",
+      "x00080030": "檢查時間",
+      "x00201208": "影像張數",
+      "x00081030": "檢查敘述"
+    }
+  },
+  "extra": {
+    "studyShare": {
+      "pdf": {
+        "title": {
+          "iconWidth": 8,
+          "text": ["      雲智數位科技"]
+        },
+        "tags": { "x00100010": "姓名", "x00100020": "病歷號碼" },
+        "validDate": { "title": "有效日期", "format": "yyyy-MM-dd HH:mm:ss" },
+        "link": "分享連結",
+        "password": "分享密碼"
+      }
+    }
+  },
+  "screen": [
+    {
+      "mobile": {
+        "modalitiesInStudy": {
+          "default": {
+            "tools": [
+              "NAVIGATOR",
+              "SERIES_GRID",
+              "IMAGE_GRID",
+              "CHANGE_SERIES",
+              "CHANGE_IMAGE",
+              {
+                "text": "明暗工具",
+                "icon": "Contrast",
+                "tools": [
+                  "Wwwc",
+                  "WwwcRegion",
+                  "INVERT",
+                  {
+                    "text": "Lung",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 1500, "windowCenter": -500 }
+                  },
+                  {
+                    "text": "Mediastinum",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 150, "windowCenter": 88 }
+                  },
+                  {
+                    "text": "Soft Tissue",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 350, "windowCenter": 50 }
+                  },
+                  "WL_SET_INPUT_VALUES",
+                  "VOI_LUT"
+                ]
+              },
+              {
+                "text": "縮放工具",
+                "icon": "AspectRatio",
+                "tools": [
+                  "Zoom",
+                  "ZOOM_REGION",
+                  "Magnify",
+                  "ZOOM_ORIGINAL",
+                  "CLEAR_ZOOM"
+                ]
+              },
+              {
+                "text": "旋轉工具",
+                "icon": "ScreenRotation",
+                "tools": [
+                  "ROTATE_LEFT_90",
+                  "ROTATE_RIGHT_90",
+                  "MIRROR_HORIZONTAL",
+                  "MIRROR_VERTICAL",
+                  "CLEAR_ROTATE"
+                ]
+              },
+              "Pan",
+              {
+                "text": "標記工具",
+                "icon": "FormatShapes",
+                "tools": [
+                  "Angle",
+                  "Length",
+                  "ArrowAnnotate",
+                  "Bidirectional",
+                  "CobbAngle",
+                  "Probe",
+                  "EllipticalRoi",
+                  "RectangleRoi",
+                  "FREEHAND_LENGTH",
+                  "FreehandRoi",
+                  "VHS",
+                  "VLAS",
+                  "Eraser",
+                  "CLEAR_IMAGE_ANNOTATIONS"
+                ]
+              },
+              "SYNC_ENABLED",
+              "OVERLAY_ENABLED",
+              "REF_LINE_ENABLED",
+              "AUTO_LINK_ENABLED",
+              "CROSSHAIRS",
+              "RESET_SERIES",
+              "TAG_INFO"
+            ]
+          }
+        }
+      },
+      "tablet": {
+        "modalitiesInStudy": {
+          "default": {
+            "tools": [
+              "NAVIGATOR",
+              "SERIES_GRID",
+              "IMAGE_GRID",
+              "CHANGE_SERIES",
+              "CHANGE_IMAGE",
+              {
+                "text": "明暗工具",
+                "icon": "Contrast",
+                "tools": [
+                  "Wwwc",
+                  "WwwcRegion",
+                  "INVERT",
+                  {
+                    "text": "Lung",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 1500, "windowCenter": -500 }
+                  },
+                  {
+                    "text": "Mediastinum",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 150, "windowCenter": 88 }
+                  },
+                  {
+                    "text": "Soft Tissue",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 350, "windowCenter": 50 }
+                  },
+                  "WL_SET_INPUT_VALUES",
+                  "VOI_LUT"
+                ]
+              },
+              {
+                "text": "縮放工具",
+                "icon": "AspectRatio",
+                "tools": [
+                  "Zoom",
+                  "ZOOM_REGION",
+                  "Magnify",
+                  "ZOOM_ORIGINAL",
+                  "CLEAR_ZOOM"
+                ]
+              },
+              {
+                "text": "旋轉工具",
+                "icon": "ScreenRotation",
+                "tools": [
+                  "ROTATE_LEFT_90",
+                  "ROTATE_RIGHT_90",
+                  "MIRROR_HORIZONTAL",
+                  "MIRROR_VERTICAL",
+                  "CLEAR_ROTATE"
+                ]
+              },
+              "Pan",
+              {
+                "text": "標記工具",
+                "icon": "FormatShapes",
+                "tools": [
+                  "Angle",
+                  "Length",
+                  "ArrowAnnotate",
+                  "Bidirectional",
+                  "CobbAngle",
+                  "Probe",
+                  "EllipticalRoi",
+                  "RectangleRoi",
+                  "FREEHAND_LENGTH",
+                  "FreehandRoi",
+                  "VHS",
+                  "VLAS",
+                  "Eraser",
+                  "CLEAR_IMAGE_ANNOTATIONS"
+                ]
+              },
+              "SYNC_ENABLED",
+              "OVERLAY_ENABLED",
+              "REF_LINE_ENABLED",
+              "AUTO_LINK_ENABLED",
+              "CROSSHAIRS",
+              "RESET_SERIES",
+              "TAG_INFO"
+            ]
+          }
+        }
+      },
+      "desktop": {
+        "modalitiesInStudy": {
+          "default": {
+            "tools": [
+              "NAVIGATOR",
+              "SERIES_GRID",
+              "IMAGE_GRID",
+              "CHANGE_SERIES",
+              "CHANGE_IMAGE",
+              {
+                "text": "明暗工具",
+                "icon": "Contrast",
+                "tools": [
+                  "Wwwc",
+                  "WwwcRegion",
+                  "INVERT",
+                  {
+                    "text": "Lung",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 1500, "windowCenter": -500 }
+                  },
+                  {
+                    "text": "Mediastinum",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 150, "windowCenter": 88 }
+                  },
+                  {
+                    "text": "Soft Tissue",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 350, "windowCenter": 50 }
+                  },
+                  "WL_SET_INPUT_VALUES",
+                  "VOI_LUT"
+                ]
+              },
+              {
+                "text": "縮放工具",
+                "icon": "AspectRatio",
+                "tools": [
+                  "Zoom",
+                  "ZOOM_REGION",
+                  "Magnify",
+                  "ZOOM_ORIGINAL",
+                  "CLEAR_ZOOM"
+                ]
+              },
+              {
+                "text": "旋轉工具",
+                "icon": "ScreenRotation",
+                "tools": [
+                  "ROTATE_LEFT_90",
+                  "ROTATE_RIGHT_90",
+                  "MIRROR_HORIZONTAL",
+                  "MIRROR_VERTICAL",
+                  "CLEAR_ROTATE"
+                ]
+              },
+              "Pan",
+              {
+                "text": "標記工具",
+                "icon": "FormatShapes",
+                "tools": [
+                  "Angle",
+                  "Length",
+                  "ArrowAnnotate",
+                  "Bidirectional",
+                  "CobbAngle",
+                  "Probe",
+                  "EllipticalRoi",
+                  "RectangleRoi",
+                  "FREEHAND_LENGTH",
+                  "FreehandRoi",
+                  "VHS",
+                  "VLAS",
+                  "Eraser",
+                  "CLEAR_IMAGE_ANNOTATIONS"
+                ]
+              },
+              "SYNC_ENABLED",
+              "OVERLAY_ENABLED",
+              "GRAPHIC_OVERLAY_ENABLED",
+              "REF_LINE_ENABLED",
+              "AUTO_LINK_ENABLED",
+              "CROSSHAIRS",
+              "RESET_SERIES",
+              "TAG_INFO",
+              "FULL_SCREEN"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

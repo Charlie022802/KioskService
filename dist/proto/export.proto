@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+//import "google/protobuf/wrappers.proto";
+//option csharp_namespace = "HD.ExportGrpcClient";
+
+package export;
+
+service Export {
+    rpc GetDriveInfo (DriveInfoRequest) returns (DriveInfoReply);
+}
+
+message DriveInfoRequest {
+  string driveType = 1;
+}
+
+message DriveInfoReply {
+  string result = 1;
+}

@@ -1,0 +1,155 @@
+{
+  "locale": "zh-TW",
+  "query": {
+    "matchingAttributes": {
+      "tags": {
+        "x00100020": { "placeholder": "病歷號碼" },
+        "x00080050": { "placeholder": "檢查單號" },
+        "x00080061": {
+          "placeholder": "類別",
+          "dropDown": ["CR", "DX", "US", "CT", "MG"],
+          "defaultValue": "MG"
+        },
+        "x00081030": {
+          "placeholder": "檢查描述",
+          "dropDown": [
+            "Screening Mammogram",
+            "STUDY FOR DEMO OF VIRTUAL COLONOSCOP"
+          ],
+          "defaultValue": "Screening Mammogram"
+        },
+        "x00080020": {
+          "format": "yyyy-MM-dd",
+          "startDate": "開始日期",
+          "endDate": "結束日期",
+          "startPreviousDays": 36500,
+          "enabled": true
+        }
+      },
+      "quickDate": { "今天": 0, "昨天": -1, "一週": 7, "一個月": 31 }
+    },
+    "includefields": {
+      "x00100020": "病歷號碼",
+      "x00100010": "姓名",
+      "x00080050": "檢查單號",
+      "x00080061": "類別",
+      "x00080020": "檢查日期",
+      "x00080030": "檢查時間",
+      "x00201208": "影像張數",
+      "x00081030": "檢查敘述"
+    }
+  },
+  "extra": {
+    "studyShare": {
+      "pdf": {
+        "title": {
+          "iconWidth": 8,
+          "text": ["      雲智數位科技"]
+        },
+        "tags": { "x00100010": "姓名", "x00100020": "病歷號碼" },
+        "validDate": { "title": "有效日期", "format": "yyyy-MM-dd HH:mm:ss" },
+        "link": "分享連結",
+        "password": "分享密碼"
+      }
+    }
+  },
+  "screen": [
+    {
+      "desktop": {
+        "navigator": { "traditional": { "anchor": "bottom", "size": 150 } },
+        "modalitiesInStudy": {
+          "MG": {
+            "sync": true,
+            "seriesMerge": false,
+            "defaultTool": "WwwcRegion",
+            "layout": {
+              "hangingStudyCond": { "x00081030": "Screening Mammogram" },
+              "seCols": [
+                {
+                  "seRows": [
+                    {
+                      "hangingSeriesCond": {
+                        "x00185101": { "val": "MLO", "expression": "EQUAL" },
+                        "x00200062": { "val": "R", "expression": "EQUAL" }
+                      },
+                      "imCols": [{ "imRows": [{}] }]
+                    },
+                    {
+                      "hangingSeriesCond": {
+                        "x00185101": { "val": "CC", "expression": "EQUAL" },
+                        "x00200062": { "val": "R", "expression": "EQUAL" }
+                      },
+                      "imCols": [{ "imRows": [{}] }]
+                    }
+                  ]
+                },
+                {
+                  "seRows": [
+                    {
+                      "hangingSeriesCond": {
+                        "x00185101": { "val": "MLO", "expression": "EQUAL" },
+                        "x00200062": { "val": "L", "expression": "EQUAL" }
+                      },
+                      "imCols": [{ "imRows": [{}] }]
+                    },
+                    {
+                      "hangingSeriesCond": {
+                        "x00185101": { "val": "CC", "expression": "EQUAL" },
+                        "x00200062": { "val": "L", "expression": "EQUAL" }
+                      },
+                      "imCols": [{ "imRows": [{}] }]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "CT": {
+            "sync": true,
+            "seriesMerge": false,
+            "defaultTool": "Wwwc",
+            "layout": {
+              "hangingStudyCond": {
+                "x00081030": "STUDY FOR DEMO OF VIRTUAL COLONOSCOPY"
+              },
+              "seCols": [
+                {
+                  "seRows": [
+                    {
+                      "hangingSeriesCond": {
+                        "x00200011": { "val": "3", "expression": "EQUAL" }
+                      },
+                      "imCols": [{ "imRows": [{}] }]
+                    },
+                    {
+                      "hangingSeriesCond": {
+                        "x00200011": { "val": "5", "expression": "EQUAL" }
+                      },
+                      "imCols": [{ "imRows": [{}] }]
+                    }
+                  ]
+                },
+                {
+                  "seRows": [
+                    {
+                      "hangingSeriesCond": {
+                        "x00200011": { "val": "4", "expression": "EQUAL" }
+                      },
+                      "imCols": [{ "imRows": [{}] }]
+                    },
+                    {
+                      "hangingSeriesCond": {
+                        "x00200011": { "val": "6", "expression": "EQUAL" }
+                      },
+                      "imCols": [{ "imRows": [{}] }]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

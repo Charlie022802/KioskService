@@ -1,0 +1,1000 @@
+{
+  "common": {
+    "download": "Download",
+    "tagInfo": "Tag Info",
+    "createGroup": "Create Group",
+    "checkUserIdValid": "Validate User ID",
+    "addInGroup": "Add in group",
+    "vendor": "Vendor Bound",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "execute": "execute",
+    "copy": "Copy",
+    "expand": "View",
+    "queueRefresh": "Refresh",
+    "halt": "Halt",
+    "restart": "Restart",
+    "operate": "Upload",
+    "updatePassword": "Change password",
+    "echo": "Test",
+    "insert": "New",
+    "refresh": "Reflash",
+    "retryAll": "Retry All",
+    "retryFailed": "Retry Failed",
+    "retryJob": "Retry Job",
+    "retry": "Retry",
+    "expeditSelected": "expedite Selected",
+    "increasePriority": "Increase Priority",
+    "decreasePriority": "Decrease Priority",
+    "setDelieveryTime": "Set Delievery Time",
+    "close": "Close",
+    "collapse": "Collapse",
+    "open": "Open",
+    "add": "Add",
+    "new": "New",
+    "ok": "Ok",
+    "cancel": "Cancel",
+    "query": "Query",
+    "enableStudyDate": "Enable Study Date",
+    "config": "Config",
+    "logout": "Logout",
+    "noData": "No Data",
+    "all": "All",
+    "edit": "Edit",
+    "editContent": "Do you want to save them?",
+    "remove": "Delete",
+    "delete": "Confirm Deletion?",
+    "confirm": "Ok",
+    "save": "Save",
+    "addSequence": "Add sequence",
+    "dateName": {
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "weeks": "Week",
+      "month": "Month",
+      "custome": "Custome"
+    }
+  },
+  "snackbar": {
+    "jobNotFound": "Jobs not Found",
+    "atLeastOne": "Please enter at least one search condition.",
+    "allDate": "Please enter either the medical record number or the examination order number.",
+    "success": "Operation Success",
+    "fail": "Operation failed",
+    "partialFail": "Some items failed to process",
+    "getDataFailed": "Failed to get data.",
+    "searchFail": "Failed to query study.",
+    "fillCorrectly": "Please fill out the form correctly.",
+    "sameDICOMTag": "The DICOM Tag already exists",
+    "noDICOMTag": "Please fill in the DICOM Tag!",
+    "noSameDICOMTag": "The DICOM Tag does not exist!",
+    "sameExeute": "The value already exists",
+    "sameName": "The Name already exists",
+    "noSameName": "The Name does not exists",
+    "sameAETitle": "The AE Title already exists",
+    "noAETitle": "Data not found, the specified AE Title does not exist.",
+    "postDeviceInfoFailed": "Failed to add Device.",
+    "deleteDeviceInfoFailed": "Failed to delete the device.",
+    "patchDeviceInfoFailed": "Failed to update the device.",
+    "getDeviceInfoFailed": "Failed to fetch device data.",
+    "deviceGroupFailed": "Failed to fetch group name list.",
+    "insertDeviceGroupNameFailed": "Failed to create Device Group Name.",
+    "deleteDeviceGroupNameFailed": "Failed to delete Device Group Name.",
+    "postRimageCoverFailed": "Data Upload Failed.",
+    "postInsertRimageListFailed": "Failed to create Rimage Label",
+    "postUpdateRimageListFailed": "Failed to Update Rimage Label",
+    "postDeleteRimageListFailed": "Failed to Delete Rimage Label",
+    "getRimageInfoFailed": "Data retrieval failed or no data available.",
+    "addUserFailed": "Failed to add user.",
+    "deleteUserFailed": "Failed to delete user.",
+    "editUserFailed": "Failed to edit user.",
+    "updatePasswordUserFailed": "Password edit failed.",
+    "getQueryStudiesResultFailed": "Failed to query study.",
+    "postSyetemCoverFailed": "Failed to update Syetem.",
+    "getSystemFailed": "Failed to fetch System Data.",
+    "postNetworkInfoFailed": "Failed to create Network.",
+    "deleteNetworkInfoFailed": "Failed to delete Network",
+    "getNetworkInfoFailed": "Data retrieval from the remote device failed or no data was found.",
+    "getPingTestInfoFailed": "Failed to retrieve Ping test data.",
+    "getEchoInfoFailed": "Failed to retrieve Echo data.",
+    "getWorklistInfoFailed": "Failed to retrieve Worklist data.",
+    "getPacsCallbackFailed": "Failed to retrieve data.",
+    "deleteFailed": "Deletion failed.",
+    "retryFailed": "Retry failed"
+  },
+  "drawer": {
+    "pacsDaily": {
+      "header": "PACS Daily",
+      "studyManager": "Study Manager",
+      "jobManager": "Job Manager",
+      "callbackJobManager": "Callback Job Manager",
+      "cacheManager": "Cache Manager",
+      "nhi24hrManager": "NHI Upload Manager"
+    },
+    "pacsSetup": {
+      "header": "PACS Setup",
+      "workflow": "Workflow",
+      "network": "Network",
+      "source": "Source",
+      "routing": "Routing",
+      "autopilot": "Autopilot",
+      "archive": "Archive",
+      "group": "Group",
+      "user": "User"
+    },
+    "mwl": {
+      "header": "Modality Worklsit",
+      "local": "Local",
+      "network": "Network",
+      "worklist": "Worklsit",
+      "dataBrowser": "Data Browser"
+    },
+    "report": {
+      "header": "Report",
+      "reportManager": "Report Manager"
+    },
+    "monitor": {
+      "header": "Monitor",
+      "eventMonitor": "Event Monitor",
+      "logMonitor": "Log Monitor"
+    },
+    "export": {
+      "system": "System",
+      "header": "Export Setup",
+      "device": "Device",
+      "deviceGroup": "Device Group",
+      "rimage": "Rimage",
+      "kioskDeviceGroup": "Kiosk Device Group",
+      "kioskDevice": "Kiosk Device",
+      "kioskDiscImport": "Kiosk Disc Import",
+      "kioskSystem": "Kiosk System"
+    }
+  },
+  "pacsDaily": {
+    "studyManager": {
+      "delete": {
+        "tooltip": "Study Delete",
+        "title": "Study Delete",
+        "passwordLabel": "Password Confirm",
+        "actionButton": "Delete",
+        "passwordCheckFailed": "Password check failed, please check again",
+        "success": "Study deletion success",
+        "failedPrefix": "Failed to delete studies, ",
+        "failedSuffix": "Please query study data again"
+      },
+      "merge": {
+        "tooltip": "Study Merge",
+        "titleStep1": "Select a primary study",
+        "titleStep2": "Review new study info",
+        "actionButton": "Merge",
+        "input": {
+          "patientName": "Patient Name",
+          "patientId": "Patient ID",
+          "accessionNumber": "Accession Number"
+        },
+        "success": "Study merge success",
+        "failedPrefix": "Failed to merge studies, ",
+        "failedSuffix": "please query study data again"
+      },
+      "split": {
+        "tooltip": "Study Split",
+        "titleStep1": "Select images to split",
+        "titleStep2": "Review new study info",
+        "actionButton": "Split",
+        "imageTable": {
+          "seriesNumber": "Series Number",
+          "modality": "Modality",
+          "instanceNumber": "Image Number",
+          "contentDate": "Image Date",
+          "contentTime": "Image Time",
+          "seriesDate": "Series Date",
+          "seriesTime": "Series Time",
+          "seriesDescription": "Series description",
+          "seriesInstanceUid": "Series instance uid",
+          "sopInstanceUid": "Sop instance uid",
+          "numberOfInstances": "Number Of Instances"
+        },
+        "input": {
+          "patientName": "Patient Name",
+          "patientId": "Patient ID",
+          "accessionNumber": "Accession Number"
+        },
+        "success": "Study split success",
+        "failedPrefix": "Failed to split study, ",
+        "failedSuffix": "Please query study data again",
+        "loadImageDataFailed": "Failed to load image data, please try again"
+      },
+      "transmit": {
+        "tooltip": "Study Transmit",
+        "title": "Select Transmit Destinations",
+        "actionButton": "Transmit",
+        "success": "Study transmit success",
+        "failedPrefix": "Failed to transmit studies, ",
+        "failedSuffix": "please query study data again",
+        "loadDestinationInfoFailed": "Failed to get transmit destination info, please try again"
+      },
+      "studyInfo": {
+        "tooltip": "Study Information Modification",
+        "title": "Study Information Modification",
+        "actionButton": "Save",
+        "input": {
+          "patientName": "Patient Name",
+          "patientId": "Patient ID",
+          "patientBirthDate": "Patient Birthday",
+          "patientSex": "Patient Sex",
+          "accessionNumber": "Accession Number",
+          "studyId": "Study ID",
+          "stationName": "Station Name",
+          "studyDate": "Study Date",
+          "studyTime": "Study Time",
+          "referringPhysicianName": "Referring Physician Name",
+          "performingPhysicianName": "Performing Physician Name",
+          "studyDescription": "Study Description",
+          "otherPatientIds": "Other Patient IDs",
+          "otherPatientNames": "Other Patient Names",
+          "institutionName": "Institution Name",
+          "institutionalDepartmentName": "Institutional Department Name",
+          "procedureCode": "Procedure Code"
+        },
+        "success": "Study info saved",
+        "failedPrefix": "Failed to save study info, ",
+        "failedSuffix": "please query study data again"
+      },
+      "lock": {
+        "lock": "Lock Study",
+        "unlock": "Unlock Study",
+        "lockSuccess": "Lock study success",
+        "unlockSuccess": "Unlock study success",
+        "lockFailed": "Lock study failed, ",
+        "unlockFailed": "Unlock study failed, ",
+        "failedSuffix": "Please query study data again"
+      },
+      "protect": {
+        "protect": "Protect Study",
+        "unprotect": "Remove Study Protection",
+        "datePicker": "Protected till",
+        "actionButton": "Protect",
+        "protectSuccess": "Protect study success",
+        "unprotectSuccess": "Study protection removed",
+        "protectFailed": "Protect study failed, ",
+        "unprotecFailed": "Remove study protection failed, ",
+        "failedSuffix": "please query study data again"
+      },
+      "autoFix": {
+        "tooltip": "Auto Study Fix",
+        "success": "Auto study fix success",
+        "failedPrefix": "Failed to auto-fix study, ",
+        "failedSuffix": "please query study data again"
+      },
+      "manualFix": {
+        "title": "Worklist Query",
+        "tooltip": "Manual Study Fix",
+        "success": "Manual study fix success",
+        "failed": "Failed to manual study fix",
+        "getRemoteAEFailed": "Failed to get remote AE list",
+        "tooltipOn": "Manual Study Fix",
+        "tooltipOff": "Close Manual Study Fix",
+        "query": {
+          "condition": {
+            "patientId": "Patient ID",
+            "patientName": "Patient Name",
+            "accessionNumber": "Accession Number",
+            "all": "All",
+            "today": "Today",
+            "yesterday": "Yesterday",
+            "weeks": "Week",
+            "month": "Month",
+            "custome": "Custome",
+            "scheduledDate": "Scheduled Date",
+            "scheduledStartDate": "Start Date",
+            "scheduledEndDate": "End Date",
+            "modality": "Modality",
+            "mwlAeTitle": "MWL AE Title",
+            "stationName": "Station Name"
+          },
+          "result": {
+            "patientId": "Patient ID",
+            "accessionNumber": "Accession Number",
+            "patientName": "Patient Name",
+            "studyDate": "Study Date",
+            "modality": "Modality",
+            "studyDescription": "Study Description",
+            "procedureCode": "Procedure Code",
+            "stationName": "Station Name",
+            "studyInstanceUid": "Study instance UID"
+          }
+        }
+      },
+      "retrieveImages": {
+        "tooltip": "Retrieve Images",
+        "title": "Retrieve Images"
+      },
+      "nonVerifyFix": {
+        "tooltip": "Non-verify-fix"
+      },
+      "queryTitle": "Study Query",
+      "clearQuery": { "tooltip": "Clear Query Data" },
+      "picture": {
+        "tooltip": "Picture Preview",
+        "tagStr": "Tag",
+        "name": "Name",
+        "value": "Values"
+      }
+    },
+    "cacheManager": {
+      "editData": {
+        "input": {
+          "aeTitle": "AE Title",
+          "dirPath": "Path",
+          "type": "Type",
+          "priority": "Priority",
+          "isOpen": "Enable",
+          "totalSpace": "Total(mb)",
+          "freeSpace": "Remaining(mb)",
+          "available": "Available(mb)",
+          "activity": "Active",
+          "path": "Path"
+        }
+      },
+      "dialog": {
+        "loadWorkflowFailed": "Failed to load work flow, please try again",
+        "deleteCacheFailed": "Failed to delete cache, please try again",
+        "editCacheFailed": "Failed to edit cache, please try again",
+        "loadCacheFailed": "Failed to load cache, please try again",
+        "addCacheFailed": "Failed to add cache, please try again",
+        "addCacheError": "Folder path cannot be repeated, please try again"
+      }
+    },
+    "jobManager": {
+      "table": {
+        "completed": "Done",
+        "remaining": "New",
+        "user": "User",
+        "aeTitle": "Host",
+        "queueName": "All Queues",
+        "accessionNumber": "Accession Number",
+        "automaticallyRefresh": "Automatically Refresh List ({{count}}s)",
+        "dateTimeCreated": "DateTime",
+        "dateTime": "Date/Time",
+        "destination": "Destination",
+        "jobType": "Job Type",
+        "patientId": "Patient ID",
+        "source": "Source",
+        "retries": "Retries",
+        "status": "Status",
+        "scheduledDate": "Date",
+        "scheduledStartDate": "Start Date",
+        "scheduledEndDate": "End Date",
+        "workflow": "Workflow",
+        "date": "Date",
+        "message": "Message",
+        "type": "Type",
+        "priority": "Priority",
+        "deliveryTime": "Delivery Time",
+        "specifiedTime": "Specified Time",
+        "errorMessage": "Error Messagg"
+      }
+    },
+    "nhi24hrManager": {
+      "table": {
+        "csvFilename": "csv Filename",
+        "status": "status",
+        "dateRange": "Date",
+        "createdStartDate": "Start",
+        "createdEndDate": "End",
+        "uploadDate": "Upload Date",
+        "filename": "Filename",
+        "type": "Type",
+        "patientId": "Patient ID",
+        "accessionNumber": "Accession Number",
+        "errorMessage": "Error Messagg",
+        "date": "Date",
+        "message": "Message"
+      }
+    }
+  },
+  "pacsSetup": {
+    "user": {
+      "input": {
+        "id": "*ID",
+        "name": "*Name",
+        "email": "Email",
+        "group": "Group",
+        "password": "*Password",
+        "rePassword": "*Enter password again"
+      },
+      "table": {
+        "id": "ID",
+        "name": "Name",
+        "email": "Email",
+        "group": "Group"
+      },
+      "tip": {
+        "must": "* is a required field",
+        "checkPassword": "The password input is inconsistent, please confirm again!"
+      }
+    },
+    "network": {
+      "table": {
+        "Operator": "Operator",
+        "Value": "Value",
+        "group": "Group",
+        "aeTitle": "AE Title",
+        "host": "Host",
+        "port": "Port",
+        "enable": "Enable",
+        "notes": "Note",
+        "aliasName": "Alias Name",
+        "transmitSetting": "Transmit Setting",
+        "retryType": "Retries",
+        "retryInterval": "Interval(sec)",
+        "maxRetries": "Maximum",
+        "isUsing": "Batch Transmission",
+        "startTime": "Start Time",
+        "stopTime": "Stop Time",
+        "image": "Image",
+        "imageCompression": "Image Compression",
+        "stationType": "Station Type",
+        "stationIsAllowTo": "Station Is Allow To",
+        "allowCStore": "Transmit to Server",
+        "canSendMultiframe": "Send Multiframe",
+        "canSendKeyImagesOnly": "Send Key Image Only",
+        "canSendStorageCommit": "Send Storage Commit",
+        "storageCommitAETitle": "AE Title",
+        "openStudyTimeoutText": "",
+        "openStudyTimeoutAText": "Study Ended After",
+        "openStudyTimeout": "",
+        "openStudyTimeoutBText": "second Timeout",
+        "receiveWithDecoding": "Decoding",
+        "allowCFind": "Query Server for All Studies",
+        "allowCMove": "Retrieve from Server",
+        "queryMaxNumber": "Max Query Number",
+        "isDicomValidation": "DICOM Valiation",
+        "isSendLEIONly": "Send/Receive LEI Only",
+        "noneZeroStatusForDuplicate": "Send Non-Zero DICOM Status for Duplicate Image",
+        "serverIsAllowedTo": "Server Is Allowed To",
+        "canTransmit": "Transmit to Station",
+        "canQuery": "Query/Retrieve from Station",
+        "sendWithEncoding": "Encoding",
+        "store": "C-Store",
+        "isAllowDuplicate": "Allow duplicate image",
+        "isJsonDeletePrivateTag": "Delete private tag",
+        "fixSeriesUid": "Modify the Series UID when the Study UID and Series UID are the same",
+        "skipOnlineStorage": "Skip Online Storage",
+        "ignoreWriteNumberFormatError": "Ignore DICOM Number Format Error",
+        "convertStorageTransferSyntax": "Convert Storage Transfer Systax",
+        "dicomImportModified": "DICOM Tag Modified",
+        "parameter1": "parameter1",
+        "parameter2": "parameter2",
+        "parameter3": "parameter3",
+        "path": "DICOM Tag",
+        "exeuteType": "execute",
+        "execute": "execute",
+        "dicomTagFilter": "DICOM Tag Filter",
+        "dicomTagFilterText": "DICOM Tag Filter",
+        "dicomClinet": "DICOM Clinet",
+        "associationLingerTimeoutInMs": "Association linger timeout(ms)",
+        "associationReleaseTimeoutInMs": "Association release timeout(ms)",
+        "associationRequestTimeoutInMs": "Association request timeout(ms)",
+        "maximumNumberOfRequestsPerAssociation": "Maximum number of requests per association",
+        "queryAndRetrieve": "Query/Retrieve",
+        "studyStatus": "Query mode",
+        "inBound": "inBound",
+        "outBound": "outBound",
+        "deep": "",
+        "dicomTag": "DICOM Tag",
+        "vr": "vr",
+        "Table": "Table",
+        "Column": "Column",
+        "Default": "Default",
+        "convert": "Convert",
+        "toJpeg": "Convert to jpeg",
+        "dicomPDFToImage": "DICOM PDF to image",
+        "dicomPDFToImageTextA": "DPI ",
+        "dicomPDFToImageTextB": "Scale width",
+        "dicomPDFToImageTextC": "Scale height",
+        "pdfDpi": "DPI",
+        "pdfScaleWidth": "Scale width",
+        "pdfScaleHeight": "Scale height",
+        "dicomPDFToImageTextTip": "（If either scale width or scale height is negative, render the image using the original PDF dimensions）",
+        "toDicomMpeg4": "Convert to DICOM mepg4",
+        "jobQueue": "Job Queue",
+        "priority": "Priority",
+        "dicomPDFTransmitOption": "DICOM PDF Transmit option",
+        "pdfToImage": "PDF to Image",
+        "singleImagePerDicom": "A single image per DICOM file",
+        "imageDpi": "DPI",
+        "imageScaleWidth": "Scale width",
+        "imageScaleHeight": "Scale height",
+        "workList": "Worklist",
+        "createWorklist": "Create a worklist based on the image source",
+        "createWorklistFromExport": "Create a worklist when inserting an export job",
+        "template": "Template",
+        "squence": "Squence",
+        "keyName": "Name",
+        "keyValue": "Value",
+        "name": "Name",
+        "value": "Value",
+        "echoDialogTitle": "Testing the connection to a station",
+        "workflow": "Workflow",
+        "station": "Station",
+        "performPingFirst": "Perform ping first"
+      },
+      "dialog": {
+        "new": {
+          "title": "New Network",
+          "do": "New",
+          "success": "Success",
+          "warning": "Please fill out the form correctly.",
+          "toggleButtons": {
+            "station": "station",
+            "configuration": "Configuration",
+            "capatilities": "Capatilities",
+            "advance": "Advance"
+          }
+        },
+        "edit": {
+          "title": "Edit Network",
+          "failed": "Failed to update.",
+          "warning": "Please fill out the form correctly.",
+          "toggleButtons": {
+            "station": "station",
+            "configuration": "Configuration",
+            "capatilities": "Capatilities",
+            "advance": "Advance"
+          }
+        },
+        "dicomImportModified": {
+          "add": {
+            "title": "DICOM Tag Modified"
+          },
+          "edit": {
+            "title": "Edit DICOM Tag Modified"
+          }
+        },
+        "dicomTagFilter": {
+          "submit": "Save"
+        },
+        "inOutBound": {
+          "warning": {
+            "samePath": "The  DICOM Tag already exists",
+            "required": "Please fill out the form correctly."
+          },
+          "title": { "inBound": "In Bound", "outBound": "Out Bound" },
+          "submit": "Save"
+        },
+        "template": {
+          "add": {
+            "title": "Template Addition",
+            "name": "Name",
+            "value": "Value"
+          },
+          "edit": {
+            "title": "Template Edit",
+            "name": "Name",
+            "value": "Value"
+          },
+          "delete": {
+            "title": "Delete?"
+          }
+        },
+        "echo": { "submit": "Test" }
+      },
+      "example": {
+        "example": "Example",
+        "dicomImportModified": {
+          "t1": "Fixed value：ReplaceAll('Fixed value')",
+          "t2": "Replace the DICOM tag value with a specific DICOM tag value：ReplaceAll(GetTagValue('00100020'))",
+          "t3": "Replace the DICOM tag value with a private DICOM tag value：ReplaceAll(GetTagValue('00331015', 'MITRA OBJECT UTF8 ATTRIBUTES 1.0'))",
+          "t4": "Replace certain words with specific ones：Replace('abc','xx')",
+          "t5": "Clear DICOM tag value：Clear()",
+          "t6": "Delete DICOM tag：Remove()",
+          "t7": "If the value at a certain position equals a specific value, replace it with another value：ReplaceAt('X','x',0)"
+        },
+        "inOutBound": {
+          "t1": "Default Example：",
+          "t2": "Text",
+          "t3": "single：\"US\"",
+          "t4": " multiple：\"US\",\"DX\"",
+          "t5": "Number",
+          "t6": "single ：10",
+          "t7": "multiple：10,20"
+        },
+        "template": {
+          "t1": "Value Example：",
+          "t2": "Text：\"US\"",
+          "t3": "Number：10"
+        }
+      }
+    },
+    "archive": {
+      "tabNavigation": {
+        "configuration": "Configuration",
+        "location": "Location",
+        "offline": "Offline"
+      },
+      "configuration": {
+        "dayAfterCreated": "Days After Study Creation",
+        "dayAfterReported": "Days After Report",
+        "maxCompressSizeGb": "Maximum Size of an Archived File (GB)",
+        "activeTime": "Active Time ",
+        "sunday": "Sunday",
+        "monday": "Monday",
+        "tuesday": "Tuesday",
+        "wednesday": "Wednesday",
+        "thursday": "Thursday",
+        "friday": "Friday",
+        "saturday": "Saturday",
+        "sundayStartDate": "Start",
+        "sundayEndDate": "End",
+        "mondayStartDate": "Start",
+        "mondayEndDate": "End",
+        "tuesdayStartDate": "Start",
+        "tuesdayEndDate": "End",
+        "wednesdayStartDate": "Start",
+        "wednesdayEndDate": "End",
+        "thursdayStartDate": "Start",
+        "thursdayEndDate": "End",
+        "fridayStartDate": "Start",
+        "fridayEndDate": "End",
+        "saturdayStartDate": "Start",
+        "saturdayEndDate": "End"
+      },
+      "location": { "cachePath": "Path", "isUsing": "Using" },
+      "offline": {
+        "hourAfterCreated": "Hours After Creation",
+        "storageType": "Storage Type",
+        "maxMediaMb": "Maximum file size (MB)",
+        "minMediaMb": "Minimum file size (MB)",
+        "copies": "Copies",
+        "btwName": "BTW Name ",
+        "userId": "User ID",
+        "activeTime": "Active Time  ",
+        "sunday": "Sunday",
+        "monday": "Monday",
+        "tuesday": "Tuesday",
+        "wednesday": "Wednesday",
+        "thursday": "Thursday",
+        "friday": "Friday",
+        "saturday": "Saturday",
+        "sundayStartDate": "Start",
+        "sundayEndDate": "End",
+        "mondayStartDate": "Start",
+        "mondayEndDate": "End",
+        "tuesdayStartDate": "Start",
+        "tuesdayEndDate": "End",
+        "wednesdayStartDate": "Start",
+        "wednesdayEndDate": "End",
+        "thursdayStartDate": "Start",
+        "thursdayEndDate": "End",
+        "fridayStartDate": "Start",
+        "fridayEndDate": "End",
+        "saturdayStartDate": "Start",
+        "saturdayEndDate": "End"
+      }
+    },
+    "autopilot": {
+      "table": {
+        "aeTitle": "AE Title",
+        "host": "Host",
+        "port": "Port",
+        "aliasName": "Alias Name",
+        "amberLine": "Amber Threshold(%)",
+        "redLine": "Red Threshold(%)",
+        "sleepTime": "Sleep Time (sec)",
+        "deleteDatabase": "Delete Database",
+        "green": "Green",
+        "isGreenUsing": "Using",
+        "isGreenVerifiedFlag": "Verified",
+        "greenStudyStatus": "StudyStatus",
+        "greenHrsSinceCreated": "Hours since created",
+        "greenHrsSinceAccessed": "Hours since accessed",
+        "amber": "Amber",
+        "isAmberUsing": "Using",
+        "isAmberVerifiedFlag": "Verified",
+        "amberStudyStatus": "StudyStatus",
+        "amberHrsSinceCreated": "Hours since created",
+        "amberHrsSinceAccessed": "Hours since accessed",
+        "red": "Red",
+        "failedKeepDays": "Verified Failed Study Keep Days",
+        "isRedUsing": "Using",
+        "isRedVerifiedFlag": "Verified",
+        "redStudyStatus": "StudyStatus",
+        "redHrsSinceCreated": "Hours since created",
+        "redHrsSinceAccessed": "Hours since accessed"
+      }
+    },
+    "source": {
+      "tabNavigation": {
+        "description": "Description",
+        "hisVerification": "HIS Verification",
+        "routing": "Routing"
+      },
+      "table": {
+        "pw": "Password",
+        "account": "ID",
+        "loginUrl": "Auth Url",
+        "authMethod": "Auth Method",
+        "contentType": "Content Type",
+        "timeoutInMs": "Timeout(Ms)",
+        "httpMethod": "Http Method",
+        "url": "API Url",
+        "api": "Send API",
+        "saveLocation": "Save Location",
+        "noRoutingData": "No Routing Data",
+        "name": "Anonymizer Name",
+        "destinationAeTitle": "Destination",
+        "convertFailToNonVerified": "Convert failed study to NonVerified",
+        "destinationAeRef": "Routing Destination",
+        "replaceUid0": "Offset Days",
+        "replaceDate0": "same Uid",
+        "replace2": "Replace With",
+        "replace1": "End Position",
+        "replace0": "Start Position",
+        "replaceAll0": "Replace With",
+        "replaceUid": "ReplaceUid",
+        "replaceDate": "ReplaceDate",
+        "replace": "Replace",
+        "replaceAll": "ReplaceAll",
+        "param": "Parameter",
+        "func": "Method",
+        "dicomtag": "Dicom tag",
+        "anonymiseInstanceUid": "ReplaceUid (Study、Series、SOP Instance UID)",
+        "anonymiseRef": "Anonymizer Name",
+        "sun": "Sunday",
+        "mon": "Monday",
+        "tue": "Tuesday",
+        "wed": "Wednesday",
+        "thu": "Thursday",
+        "fri": "Friday",
+        "sat": "Saturday",
+        "attributeType": "Attribute Type",
+        "attributeName": "Attribute Name",
+        "constraintType": "Constraint Type",
+        "constraintValue": "Constraint Value",
+        "routingName": "Routing Preset",
+        "routingContent": "Routing",
+        "routingRef": "Routing Preset",
+        "routingTimeName": "Routing Time",
+        "routingTime": "Routing Time",
+        "anonymiseName": "DICOM Anonymizer",
+        "summaryOnly": "Only route studies with key images",
+        "summaryIfAvailable": "If key images exist, only route key images",
+        "summaryIfAvailableText": "Only route key images",
+        "callingAeTitle": "Routing Calling AE Title",
+        "destinationAeRefs": "Routing Destinations",
+        "routingDestinations": "Routing Destinations",
+        "routingConstraints": "Routing Constraints",
+        "stationName": "Station Name",
+        "aliasName": "Alias",
+        "institutionName": "Institution",
+        "departmentName": "Department",
+        "hisVerification": "HIS Verification",
+        "routing": "Routing",
+        "routingRefs": "Routing",
+        "verifyFlag": "Perform HIS Verification",
+        "hisAeTitle": "AE title for HIS station to  verify against",
+        "notificationOptions": "Notification Options",
+        "notifyCompleted": "Send MPPS HIS Notification to verification AE when study has been received",
+        "verificationOptions": "Verification Options",
+        "onlyStudyDateVerifyModality": "Also use modality",
+        "bothVerifyModality": "Also use modality when using study date",
+        "verifyPatientId": "Use Patient ID",
+        "verifyPatientName": "Use Patient Name",
+        "patientIdentification": "2.Patient  Identification",
+        "studyIdentification": "1.Study Identification",
+        "verifyAccessionNumber": "Use Accession Number",
+        "verifyStudyDate": "Use Study Date",
+        "verifyAccessionNumberAndVerifyStudyDate": "Use Accession Number when present,otherwise use study date"
+      }
+    },
+    "routing": {
+      "table": {
+        "modality": "Modality",
+        "destinationAeTitle": "Destination",
+        "destinationAeRef": "Destination",
+        "anonymiseName": "DICOM Anonymizer",
+        "anonymiseRef": "DICOM Anonymizer",
+        "anonymizer": "DICOM Anonymizer"
+      }
+    }
+  },
+  "export": {
+    "system": {
+      "table": {
+        "browserDeviceAutoRefreshSec": "The webpage refreshes device information every few seconds",
+        "browserBurnAutoRefreshSec": "The webpage refreshes burn information every few seconds",
+        "burnMaxCount": "Maximum Burn Copies",
+        "cdWarningPercent": "CD Warning Percentage",
+        "dvdWarningPercent": "DVD Warning Percentage",
+        "bdWarningPercent": "BD Warning Percentage",
+        "inkWarningPercent": "Ink Warning Percentage",
+        "transferWarningPercent": "Transfer Warning Percentage",
+        "cdMediaByte": "Configure the CD storage size(Byte)",
+        "dvdMediaByte": "Configure the DVD storage size(Byte)",
+        "bdMediaByte": "Configure the BD storage size(Byte)",
+        "name": "Name",
+        "modalityName": "Modality Name",
+        "modalityValue": "Modality Value(Byte)",
+        "onlyJpeg": "Only JPG",
+        "containViewer": "Include viewer",
+        "createDicomFolder": "Create DICOM folder",
+        "includeExtension": "File includes an extension(.dcm)",
+        "dicomTagRules": "DICOM Tag Modified",
+        "path": "DICOM tag",
+        "execute": "execute",
+        "exeuteType": "execute",
+        "parameter1": "parameter1",
+        "parameter2": "parameter2",
+        "parameter3": "parameter3",
+        "hisAeTitle": "AE title for HIS station to verify against",
+        "rimageDevice": "Rimage Device"
+      },
+      "toggleButtons": {
+        "configuration": "Configuration",
+        "output": "Output",
+        "dicomEstimatedSize": "DICOM Estimated Size"
+      },
+      "dialog": {
+        "delete": { "title": "Delete?" },
+        "add": { "title": "New Output" },
+        "edit": { "title": "Edit Output" },
+        "changeConfiguration": { "title": "You have unsaved changes" }
+      }
+    },
+    "device": {
+      "table": {
+        "device": "Device",
+        "aliasName": "Alias Name",
+        "deviceGroupName": "Device Group Name",
+        "deviceGroupRef": "Device Group Name",
+        "deviceUuid": "Device ID",
+        "expiryDate": "Expiry Date",
+        "vendor": "Vendor"
+      }
+    },
+    "deviceGroup": {
+      "table": {
+        "deviceGroupName": "Dvice Group Name"
+      },
+      "tooltip": {
+        "refreshFailed": "Failed to fetch device data.",
+        "deviceGroupFailed": "Failed to fetch group name list."
+      }
+    },
+    "rimage": {
+      "table": {
+        "collapse": "Collapse",
+        "label": "Label",
+        "coverName": "Cover Name",
+        "name": "Name",
+        "value": "Value",
+        "btw-hash": "BTW",
+        "jpg-hash": "Image",
+        "operateCol": "Operation",
+        "operateButton": "upload image",
+        "type": "Type",
+        "selectFile": "Select File",
+        "addLabel": "New/Modify Label",
+        "addName": "Name",
+        "addValueType": "Access method",
+        "addValue": "Value",
+        "fixedValue": "Constant value",
+        "labelTitle": "Label",
+        "dicomTag": "DICOM Tag",
+        "close": "Collapse",
+        "open": "Expand"
+      },
+      "dialog": {
+        "operate": {
+          "warning": "Please select a file"
+        },
+        "dialog": {
+          "title": "Overwrite the original value?"
+        }
+      }
+    },
+    "kioskDeviceGroup": { "table": { "deviceGroupName": "Dvice Group Name" } },
+    "kioskDevice": {
+      "table": {
+        "device": "Device",
+        "aliasName": "Alias Name",
+        "deviceGroupName": "Device Group Name",
+        "deviceGroupRef": "Device Group Name",
+        "deviceUuid": "Device ID",
+        "expiryDate": "Expiry Date",
+        "vendor": "Vendor",
+        "divisionNo": "Division No",
+        "costNo": "Cost No",
+        "drNo": "Dr No",
+        "roomNo": "Room No",
+        "macNo": "Mac No",
+        "stockCostNo": "Stock Cost No"
+      }
+    },
+    "kioskDiscImport": {
+      "discStorageDialog": {
+        "title": "Disc Storage"
+      },
+      "seriesInfoDialog": {
+        "title": "Series Info"
+      },
+      "cardPhotoDialog": {
+        "title": "Card Photo",
+        "insertTitle": "Insert Card Photo",
+        "ejectTitle": "Eject Card Photo",
+        "inserted": "插卡擷取",
+        "removed": "退卡擷取",
+        "noImage": "No image available",
+        "dateTimeCreated": "DateTime",
+        "otherPatientId": "Other Patient ID",
+        "patientId": "Patient ID",
+        "patientName": "Patient Name"
+      },
+      "tableBar": {
+        "retryJob": "Retry Job",
+        "seriesInfo": "Series Info",
+        "cardPhoto": "Card Photo",
+        "discStorage": "Disc Storage"
+      },
+      "table": {
+        "dateTimeCreated": "DateTime",
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "patientId": "Patient ID",
+        "patientName": "Patient Name",
+        "status": "Status",
+        "deviceUuid": "Device",
+        "deviceName": "Device Name",
+        "ejectDisc": "Eject Disc",
+        "discEventRef": "Record ID",
+        "formNo": "Form No",
+        "otherPatientId": "ID No",
+        "insertedTime": "Inserted Time",
+        "ejectedTime": "Ejected Time",
+        "slotNo": "Slot No",
+        "drivetType": "Drive Type",
+        "statusCode": "Status Code",
+        "activityRecords": "Activity Records",
+        "errorMessage": "Error Message",
+        "automaticallyRefresh": "Automatically Refresh List ({{count}}s)",
+        "date": "Date",
+        "message": "Message",
+        "discTransfer": "",
+        "transferLoadFailed": "Failed to load transfer records."
+      },
+      "transfer": {
+        "accessionNumber": "Accession Number",
+        "status": "Status",
+        "statusCode": "Status Code",
+        "studyDescription": "Study Description",
+        "dicomConnection": "Destination",
+        "totalImages": "Total Image",
+        "doneImages": "Done Image",
+        "retryCount": "Retry Count",
+        "nextRetryAt": "Next Retry Time",
+        "priority": "Priority",
+        "studyInstanceUid": "Study Instance UID",
+        "errorMessage": "Error Message"
+      }
+    }
+  },
+  "mwl": {
+    "network": {
+      "tabNavigation": { "NETWORK": "Network" },
+      "table": {
+        "vendor": "Vendor",
+        "product": "Product",
+        "aeTitle": "AE Title",
+        "host": "Host",
+        "port": "Port",
+        "sendWithEncoding": "Send with Encoding",
+        "queryMaxNumber": "Query Max Number",
+        "joinProcedure": "Enable multiple orders per request",
+        "skipProcedureCodeSequence": "Skip the Procedure Code Sequence",
+        "inBound": "inBound",
+        "outBound": "Out Bound"
+      }
+    }
+  }
+}

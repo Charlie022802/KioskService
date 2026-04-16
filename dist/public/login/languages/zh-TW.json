@@ -1,0 +1,23 @@
+{
+  "loginPage": {
+    "email": "電子郵件",
+    "id": "使用者ID",
+    "pw": "密碼",
+    "login": "登入",
+    "loginFailed": "登入失敗",
+    "studyShare": {
+      "pw": "檢查分享密碼",
+      "check": "核對密碼",
+      "failed": "密碼不正確"
+    },
+    "redirectDialog": {
+      "header": "前往應用程式:",
+      "app": {
+        "webViewer": "Web Viewer",
+        "adminTool": "Admin Tool",
+        "emr": "Emr",
+        "manuals": "Manuals"
+      }
+    }
+  }
+}

@@ -1,0 +1,464 @@
+{
+  "locale": "en-US",
+  "query": {
+    "matchingAttributes": {
+      "tags": {
+        "x00100020": { "placeholder": "Patient ID" },
+        "x00080050": { "placeholder": "Accession No." },
+        "x00080061": {
+          "placeholder": "Modality",
+          "dropDown": ["CR", "DX", "US", "CT"]
+        },
+        "x00080020": {
+          "format": "yyyy-MM-dd",
+          "startDate": "Start Date",
+          "endDate": "End Date",
+          "enabled": true
+        }
+      },
+      "quickDate": { "1D": 1, "3D": 3, "1W": 7, "1M": 31 }
+    },
+    "includefields": {
+      "x00100020": "ID",
+      "x00100010": "Name",
+      "x00080050": "Accession No.",
+      "x00080061": "Modality",
+      "x00080020": "Date",
+      "x00080030": "Time",
+      "x00201208": "Images",
+      "x00081030": "Description"
+    },
+    "sortConditions": { "x00080020": { "ascending": true } }
+  },
+  "extra": {
+    "studyShare": {
+      "pdf": {
+        "title": { "iconWidth": 8, "text": ["    Hyper Digital Tech"] },
+        "tags": { "x00100010": "Name", "x00100020": "Patient ID" },
+        "validDate": { "title": "Valid Date", "format": "yyyy-MM-dd HH:mm:ss" },
+        "link": "Link",
+        "password": "Password"
+      }
+    }
+  },
+  "general": {
+    "dragUpToZoom": true,
+    "autoplayMultiframe": true,
+    "circularChangeImagePage": false
+  },
+  "screen": [
+    {
+      "mobile": {
+        "toolbar": { "anchor": "bottom", "align": "start" },
+        "navigator": {
+          "drawer": {
+            "anchor": "left",
+            "treePreviewInfo": {
+              "PATIENT": { "x00100010": "", "x00100040": "⚦" },
+              "STUDY": { "x00080050": "", "x00201208": "❏" },
+              "SERIES": { "x00200011": "№", "x00201209": "❏", "x00080060": "" }
+            },
+            "imagePreviewInfo": {
+              "STUDY": { "x00080020": "📅" },
+              "SERIES": { "x00200011": "№", "x0008103e": "" }
+            }
+          }
+        },
+        "modalitiesInStudy": {
+          "default": {
+            "sync": true,
+            "seriesMerge": false,
+            "WLSyncByRatio": false,
+            "WLSyncAfterTriggered": true,
+            "autoLinkDefaultOn": true,
+            "VOILUTEnabled": true,
+            "defaultTool": "Wwwc",
+            "tools": [
+              "NAVIGATOR",
+              "SERIES_GRID",
+              "IMAGE_GRID",
+              "CHANGE_SERIES",
+              "CHANGE_IMAGE",
+              {
+                "text": "W/L",
+                "icon": "Contrast",
+                "tools": [
+                  "Wwwc",
+                  "WwwcRegion",
+                  "INVERT",
+                  {
+                    "text": "Lung",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 1500, "windowCenter": -500 }
+                  },
+                  {
+                    "text": "Mediastinum",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 150, "windowCenter": 88 }
+                  },
+                  {
+                    "text": "Soft Tissue",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 350, "windowCenter": 50 }
+                  },
+                  "WL_SET_INPUT_VALUES",
+                  "WL_SYNC_BY_RATIO_ENABLED",
+                  "VOI_LUT"
+                ]
+              },
+              {
+                "text": "Zoom",
+                "icon": "AspectRatio",
+                "tools": [
+                  "Zoom",
+                  "ZOOM_REGION",
+                  "Magnify",
+                  "ZOOM_ORIGINAL",
+                  "CLEAR_ZOOM"
+                ]
+              },
+              {
+                "text": "Rotate",
+                "icon": "ScreenRotation",
+                "tools": [
+                  "ROTATE_LEFT_90",
+                  "ROTATE_RIGHT_90",
+                  "MIRROR_HORIZONTAL",
+                  "MIRROR_VERTICAL",
+                  "CLEAR_ROTATE"
+                ]
+              },
+              "Pan",
+              {
+                "text": "Annotation",
+                "icon": "FormatShapes",
+                "tools": [
+                  "Angle",
+                  "Length",
+                  "ArrowAnnotate",
+                  "Bidirectional",
+                  "CobbAngle",
+                  "Probe",
+                  "EllipticalRoi",
+                  "RectangleRoi",
+                  "FREEHAND_LENGTH",
+                  "FreehandRoi",
+                  "VHS",
+                  "VLAS",
+                  "Eraser",
+                  "CLEAR_IMAGE_ANNOTATIONS"
+                ]
+              },
+              "SYNC_ENABLED",
+              "OVERLAY_ENABLED",
+              "GRAPHIC_OVERLAY_ENABLED",
+              "REF_LINE_ENABLED",
+              "AUTO_LINK_ENABLED",
+              "CROSSHAIRS",
+              "RESET_SERIES",
+              "TAG_INFO"
+            ],
+            "overlay": {
+              "topLeft": [
+                { "x00100010,x00100020": "" },
+                { "x00100030": "Birthday" },
+                { "x00101010,x00100040": "" }
+              ],
+              "topRight": [
+                { "x00080020": "Study date" },
+                { "x00081030": "Desc" }
+              ],
+              "bottomLeft": [
+                "FOCUS",
+                { "x00200011": "Series" },
+                { "x00080060": "Modality" },
+                "IMAGE_COUNT"
+              ],
+              "bottomRight": [
+                "VIDEO_TIME",
+                "CURRENT_FRAME",
+                "FPS",
+                "PIXEL_SIZE",
+                "ZOOM",
+                "WINDOW/LEVEL"
+              ]
+            }
+          }
+        }
+      },
+      "tablet": {
+        "toolbar": { "anchor": "top", "align": "start" },
+        "navigator": {
+          "drawer": {
+            "anchor": "left",
+            "treePreviewInfo": {
+              "PATIENT": { "x00100010": "", "x00100040": "⚦" },
+              "STUDY": { "x00080050": "", "x00201208": "❏" },
+              "SERIES": { "x00200011": "№", "x00201209": "❏", "x00080060": "" }
+            },
+            "imagePreviewInfo": {
+              "STUDY": { "x00080020": "📅" },
+              "SERIES": { "x00200011": "№", "x0008103e": "" }
+            }
+          }
+        },
+        "modalitiesInStudy": {
+          "default": {
+            "sync": true,
+            "seriesMerge": false,
+            "WLSyncByRatio": false,
+            "WLSyncAfterTriggered": true,
+            "autoLinkDefaultOn": true,
+            "VOILUTEnabled": true,
+            "defaultTool": "Wwwc",
+            "tools": [
+              "NAVIGATOR",
+              "SERIES_GRID",
+              "IMAGE_GRID",
+              "CHANGE_SERIES",
+              "CHANGE_IMAGE",
+              {
+                "text": "W/L",
+                "icon": "Contrast",
+                "tools": [
+                  "Wwwc",
+                  "WwwcRegion",
+                  "INVERT",
+                  {
+                    "text": "Lung",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 1500, "windowCenter": -500 }
+                  },
+                  {
+                    "text": "Mediastinum",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 150, "windowCenter": 88 }
+                  },
+                  {
+                    "text": "Soft Tissue",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 350, "windowCenter": 50 }
+                  },
+                  "WL_SET_INPUT_VALUES",
+                  "WL_SYNC_BY_RATIO_ENABLED",
+                  "VOI_LUT"
+                ]
+              },
+              {
+                "text": "Zoom",
+                "icon": "AspectRatio",
+                "tools": [
+                  "Zoom",
+                  "ZOOM_REGION",
+                  "Magnify",
+                  "ZOOM_ORIGINAL",
+                  "CLEAR_ZOOM"
+                ]
+              },
+              {
+                "text": "Rotate",
+                "icon": "ScreenRotation",
+                "tools": [
+                  "ROTATE_LEFT_90",
+                  "ROTATE_RIGHT_90",
+                  "MIRROR_HORIZONTAL",
+                  "MIRROR_VERTICAL",
+                  "CLEAR_ROTATE"
+                ]
+              },
+              "Pan",
+              {
+                "text": "Annotation",
+                "icon": "FormatShapes",
+                "tools": [
+                  "Angle",
+                  "Length",
+                  "ArrowAnnotate",
+                  "Bidirectional",
+                  "CobbAngle",
+                  "Probe",
+                  "EllipticalRoi",
+                  "RectangleRoi",
+                  "FREEHAND_LENGTH",
+                  "FreehandRoi",
+                  "VHS",
+                  "VLAS",
+                  "Eraser",
+                  "CLEAR_IMAGE_ANNOTATIONS"
+                ]
+              },
+              "SYNC_ENABLED",
+              "OVERLAY_ENABLED",
+              "GRAPHIC_OVERLAY_ENABLED",
+              "REF_LINE_ENABLED",
+              "AUTO_LINK_ENABLED",
+              "CROSSHAIRS",
+              "RESET_SERIES",
+              "TAG_INFO"
+            ],
+            "overlay": {
+              "topLeft": [
+                { "x00100010,x00100020": "" },
+                { "x00100030": "Birthday" },
+                { "x00101010,x00100040": "" }
+              ],
+              "topRight": [
+                { "x00080020": "Study date" },
+                { "x00081030": "Desc" }
+              ],
+              "bottomLeft": [
+                "FOCUS",
+                { "x00200011": "Series" },
+                { "x00080060": "Modality" },
+                "IMAGE_COUNT"
+              ],
+              "bottomRight": [
+                "VIDEO_TIME",
+                "CURRENT_FRAME",
+                "FPS",
+                "PIXEL_SIZE",
+                "ZOOM",
+                "WINDOW/LEVEL"
+              ]
+            }
+          }
+        }
+      },
+      "desktop": {
+        "toolbar": { "anchor": "top", "align": "start" },
+        "navigator": {
+          "traditional": {
+            "anchor": "left",
+            "size": 200,
+            "sortConditions": {
+              "x00080020": { "ascending": false },
+              "x00080030": { "ascending": false }
+            }
+          }
+        },
+        "modalitiesInStudy": {
+          "default": {
+            "sync": true,
+            "seriesMerge": false,
+            "WLSyncByRatio": false,
+            "WLSyncAfterTriggered": true,
+            "autoLinkDefaultOn": true,
+            "VOILUTEnabled": true,
+            "defaultTool": "Wwwc",
+            "tools": [
+              "NAVIGATOR",
+              "SERIES_GRID",
+              "IMAGE_GRID",
+              "CHANGE_SERIES",
+              "CHANGE_IMAGE",
+              {
+                "text": "W/L",
+                "icon": "Contrast",
+                "tools": [
+                  "Wwwc",
+                  "WwwcRegion",
+                  "INVERT",
+                  {
+                    "text": "Lung",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 1500, "windowCenter": -500 }
+                  },
+                  {
+                    "text": "Mediastinum",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 150, "windowCenter": 88 }
+                  },
+                  {
+                    "text": "Soft Tissue",
+                    "icon": "Contrast",
+                    "WL": { "windowWidth": 350, "windowCenter": 50 }
+                  },
+                  "WL_SET_INPUT_VALUES",
+                  "WL_SYNC_BY_RATIO_ENABLED",
+                  "VOI_LUT"
+                ]
+              },
+              {
+                "text": "Zoom",
+                "icon": "AspectRatio",
+                "tools": [
+                  "Zoom",
+                  "ZOOM_REGION",
+                  "Magnify",
+                  "ZOOM_ORIGINAL",
+                  "CLEAR_ZOOM"
+                ]
+              },
+              {
+                "text": "Rotate",
+                "icon": "ScreenRotation",
+                "tools": [
+                  "ROTATE_LEFT_90",
+                  "ROTATE_RIGHT_90",
+                  "MIRROR_HORIZONTAL",
+                  "MIRROR_VERTICAL",
+                  "CLEAR_ROTATE"
+                ]
+              },
+              "Pan",
+              {
+                "text": "Annotation",
+                "icon": "FormatShapes",
+                "tools": [
+                  "Angle",
+                  "Length",
+                  "ArrowAnnotate",
+                  "Bidirectional",
+                  "CobbAngle",
+                  "Probe",
+                  "EllipticalRoi",
+                  "RectangleRoi",
+                  "FREEHAND_LENGTH",
+                  "FreehandRoi",
+                  "VHS",
+                  "VLAS",
+                  "Eraser",
+                  "CLEAR_IMAGE_ANNOTATIONS"
+                ]
+              },
+              "SYNC_ENABLED",
+              "OVERLAY_ENABLED",
+              "GRAPHIC_OVERLAY_ENABLED",
+              "REF_LINE_ENABLED",
+              "AUTO_LINK_ENABLED",
+              "CROSSHAIRS",
+              "RESET_SERIES",
+              "TAG_INFO",
+              "FULL_SCREEN"
+            ],
+            "overlay": {
+              "topLeft": [
+                { "x00100010,x00100020": "" },
+                { "x00100030": "Birthday" },
+                { "x00101010,x00100040": "" }
+              ],
+              "topRight": [
+                { "x00080020": "Study date" },
+                { "x00081030": "Desc" }
+              ],
+              "bottomLeft": [
+                "FOCUS",
+                { "x00200011": "Series" },
+                { "x00080060": "Modality" },
+                "IMAGE_COUNT"
+              ],
+              "bottomRight": [
+                "VIDEO_TIME",
+                "CURRENT_FRAME",
+                "FPS",
+                "PIXEL_SIZE",
+                "ZOOM",
+                "WINDOW/LEVEL"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+syntax = "proto3";
+
+option csharp_namespace = "HD.WebDicomSCU";
+
+package web_dicom_scu;
+
+service WebDicomSCU {
+    rpc SendCEcho (CEchoRequest) returns (CEchoResponse);
+    rpc SendCFind (CFindRequest) returns (CFindResponse);
+    rpc SendWorklistQuery (WorklistQueryRequest) returns (WorklistQueryResponse);
+    rpc SendCStore (CStoreRequest) returns (CStoreResponse);
+    rpc SendCMove (CMoveRequest) returns (CMoveResponse);
+}
+enum DicomState {
+    success = 0;
+    cancel = 1;
+    pending = 2;
+    warning = 3;
+    failure = 4;
+}
+
+message CEchoRequest {
+  string host = 1;
+  int32 port = 2;
+  string callingAE = 3;
+  string calledAE = 4;
+  int32 requestTimeoutInMs = 5;
+}
+
+message CEchoResponse {
+   DicomState dicomState = 1;
+   string dicomCode = 2;
+   string errMessage = 3;
+}
+
+enum RequestLevel {
+    Study = 0;
+    Series = 1;
+    Image = 2;
+}
+
+message CFindRequest {
+  string host = 1;
+  int32 port = 2;
+  string callingAE = 3;
+  string calledAE = 4;
+  int32 requestTimeoutInMs = 5;
+  RequestLevel queryLevel = 6;
+  string queryDataset = 7;
+}
+
+message CFindResponse {
+  DicomState dicomState = 1;
+  string dicomCode = 2;
+  string errMessage = 3;
+  repeated string message = 4;
+}
+
+message WorklistQueryRequest {
+  string host = 1;
+  int32 port = 2;
+  string callingAE = 3;
+  string calledAE = 4;
+  int32 requestTimeoutInMs = 5;
+  string queryDataset = 6;
+}
+
+message WorklistQueryResponse {
+  DicomState dicomState = 1;
+  string dicomCode = 2;
+  string errMessage = 3;
+  repeated string message = 4;
+}
+
+message CStoreRequest {
+  string host = 1;
+  int32 port = 2;
+  string callingAE = 3;
+  string calledAE = 4;
+  int32 requestTimeoutInMs = 5;
+  repeated string dicomFiles = 6;
+}
+
+message CStoreResponse {
+  DicomState dicomState = 1;
+  string dicomCode = 2;
+  string errMessage = 3;
+  repeated string imageErrMessage = 4;
+}
+
+message CMoveRequest {
+  string host = 1;
+  int32 port = 2;
+  string callingAE = 3;
+  string calledAE = 4;
+  int32 requestTimeoutInMs = 5;
+  string destinationAE = 6;
+  string studyInstanceUid = 7;
+  string seriesInstanceUid = 8;
+  string sopInstanceUid = 9;
+}
+
+message CMoveResponse {
+  DicomState dicomState = 1;
+  string dicomCode = 2;
+  string errMessage = 3;
+  repeated string imageErrMessage = 4;
+  int32 remaining = 5;
+  int32 completed = 6;
+  int32 warnings = 7;
+  int32 failures = 8;
+}
